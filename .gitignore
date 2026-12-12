@@ -45,3 +45,8 @@
 /26-fall/algo/.agents/skills/*
 !/26-fall/algo/.agents/skills/algo-hw/
 !/26-fall/algo/.agents/skills/algo-hw/**
+
+!/26-fall/dyn/
+/26-fall/dyn/*
+!/26-fall/dyn/pull-up/
+!/26-fall/dyn/pull-up/**

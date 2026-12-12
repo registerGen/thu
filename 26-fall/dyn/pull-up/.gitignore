@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+runs/
+.ruff_cache/
+
+# XeLaTeX and latexmk intermediates for the course manuscript
+/report.aux
+/report.fdb_latexmk
+/report.fls
+/report.log
+/report.out
+/report.xdv

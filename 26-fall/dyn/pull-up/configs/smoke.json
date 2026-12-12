@@ -1,0 +1,32 @@
+{
+  "profile": "smoke",
+  "starts": [
+    "original"
+  ],
+  "work_seed": 2,
+  "coarse_s": 0.05,
+  "fine_s": 0.025,
+  "feasibility_iterations": 650,
+  "optimization_iterations": 80,
+  "ten_work_spacing_s": [
+    0.05
+  ],
+  "smoothing_W": [
+    4.0
+  ],
+  "ten_work_iterations": 400,
+  "torque_sources": [
+    "work",
+    "torque"
+  ],
+  "hip_origins": [
+    "free",
+    "minimum"
+  ],
+  "tier_iterations": [
+    320,
+    500,
+    320
+  ],
+  "paired_iterations": 0
+}

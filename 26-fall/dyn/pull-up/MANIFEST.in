@@ -1,0 +1,9 @@
+include pytest.ini pyrightconfig.json ruff.toml
+include report.tex report.pdf
+recursive-include configs *.json
+recursive-include docs *.md
+recursive-include tests *.py
+include benchmarks/README.md
+recursive-include benchmarks *.py
+recursive-include benchmarks/results/research *.json *.csv
+recursive-include demo *.py *.mjs *.html *.css

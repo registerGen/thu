@@ -1,0 +1,42 @@
+{
+  "profile": "extended",
+  "starts": [
+    "original",
+    "unrestricted_reversal",
+    "direct",
+    "opposite_reversal",
+    "elbow_first",
+    "work_derived",
+    "perturbed_1",
+    "perturbed_2"
+  ],
+  "work_seed": 2,
+  "coarse_s": 0.05,
+  "fine_s": 0.025,
+  "feasibility_iterations": 650,
+  "optimization_iterations": 500,
+  "ten_work_spacing_s": [
+    0.05,
+    0.025
+  ],
+  "smoothing_W": [
+    4.0,
+    0.8
+  ],
+  "ten_work_iterations": 400,
+  "torque_sources": [
+    "work",
+    "torque"
+  ],
+  "hip_origins": [
+    "free",
+    "minimum",
+    "entry"
+  ],
+  "tier_iterations": [
+    320,
+    500,
+    320
+  ],
+  "paired_iterations": 320
+}

@@ -1,0 +1,5724 @@
+{
+  "schema": "pullup-damped-v2",
+  "runs": [
+    {
+      "name": "damped-standard",
+      "config": {
+        "command": "run",
+        "studies": [
+          "single",
+          "double",
+          "ten"
+        ],
+        "objectives": [
+          "work",
+          "torque"
+        ],
+        "jobs": 4,
+        "replay_steps_s": [
+          0.002,
+          0.001,
+          0.0005
+        ],
+        "experiment": {
+          "profile": "default",
+          "starts": [
+            "original",
+            "direct",
+            "work_derived"
+          ],
+          "work_seed": 2,
+          "coarse_s": 0.05,
+          "fine_s": 0.025,
+          "feasibility_iterations": 650,
+          "optimization_iterations": 500,
+          "ten_work_spacing_s": [
+            0.05
+          ],
+          "smoothing_W": [
+            4.0
+          ],
+          "ten_work_iterations": 400,
+          "torque_sources": [
+            "work",
+            "torque"
+          ],
+          "hip_origins": [
+            "free",
+            "minimum"
+          ],
+          "tier_iterations": [
+            320,
+            500,
+            320
+          ],
+          "paired_iterations": 0,
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ]
+        },
+        "radau_degree": 4,
+        "joint_damping_Nms_rad": [
+          0.146,
+          0.84,
+          4.8
+        ],
+        "tasks": {
+          "single": {
+            "problem": {
+              "body": {
+                "masses": [
+                  2.343834383438344,
+                  3.013501350135013,
+                  32.65866586658665,
+                  23.98399839983998
+                ],
+                "lengths": [
+                  0.2869999999999999,
+                  0.318,
+                  0.7730000000000001,
+                  0.843
+                ],
+                "d": 0.31400000000000006,
+                "g": 9.81,
+                "leg_com_m": null,
+                "leg_inertia_kgm2": null,
+                "joint_damping_Nms_rad": [
+                  0.146,
+                  0.84,
+                  4.8
+                ]
+              },
+              "task": {
+                "repetitions": 1,
+                "hold": 0.1,
+                "bottom": {
+                  "max_rise_above_hang": 0.02,
+                  "elbow_tolerance": 0.08726646259971647,
+                  "hold": 0.0
+                },
+                "height": 0.0
+              },
+              "caps": [
+                125.0,
+                160.0,
+                140.0
+              ],
+              "horizon": 3.0,
+              "low": [
+                0.0,
+                -2.8797932657906435,
+                -0.7853981633974483
+              ],
+              "high": [
+                2.530727415391778,
+                0.0,
+                0.3141592653589793
+              ],
+              "trunk_lean_min": -0.4363323129985824,
+              "trunk_lean_max": 0.4363323129985824,
+              "theta0": [
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966
+              ],
+              "omega0": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "slew": [
+              600.0,
+              800.0,
+              600.0
+            ],
+            "speed": [
+              150.0,
+              240.0,
+              240.0
+            ],
+            "acceleration": [
+              1500.0,
+              2400.0,
+              2400.0
+            ],
+            "forearm": 35.0,
+            "initial_moments": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "double": {
+            "problem": {
+              "body": {
+                "masses": [
+                  2.343834383438344,
+                  3.013501350135013,
+                  32.65866586658665,
+                  23.98399839983998
+                ],
+                "lengths": [
+                  0.2869999999999999,
+                  0.318,
+                  0.7730000000000001,
+                  0.843
+                ],
+                "d": 0.31400000000000006,
+                "g": 9.81,
+                "leg_com_m": null,
+                "leg_inertia_kgm2": null,
+                "joint_damping_Nms_rad": [
+                  0.146,
+                  0.84,
+                  4.8
+                ]
+              },
+              "task": {
+                "repetitions": 2,
+                "hold": 0.1,
+                "bottom": {
+                  "max_rise_above_hang": 0.02,
+                  "elbow_tolerance": 0.08726646259971647,
+                  "hold": 0.0
+                },
+                "height": 0.0
+              },
+              "caps": [
+                125.0,
+                160.0,
+                140.0
+              ],
+              "horizon": 6.0,
+              "low": [
+                0.0,
+                -2.8797932657906435,
+                -0.7853981633974483
+              ],
+              "high": [
+                2.530727415391778,
+                0.0,
+                0.3141592653589793
+              ],
+              "trunk_lean_min": -0.4363323129985824,
+              "trunk_lean_max": 0.4363323129985824,
+              "theta0": [
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966
+              ],
+              "omega0": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "slew": [
+              600.0,
+              800.0,
+              600.0
+            ],
+            "speed": [
+              150.0,
+              240.0,
+              240.0
+            ],
+            "acceleration": [
+              1500.0,
+              2400.0,
+              2400.0
+            ],
+            "forearm": 35.0,
+            "initial_moments": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "ten": {
+            "problem": {
+              "body": {
+                "masses": [
+                  2.343834383438344,
+                  3.013501350135013,
+                  32.65866586658665,
+                  23.98399839983998
+                ],
+                "lengths": [
+                  0.2869999999999999,
+                  0.318,
+                  0.7730000000000001,
+                  0.843
+                ],
+                "d": 0.31400000000000006,
+                "g": 9.81,
+                "leg_com_m": null,
+                "leg_inertia_kgm2": null,
+                "joint_damping_Nms_rad": [
+                  0.146,
+                  0.84,
+                  4.8
+                ]
+              },
+              "task": {
+                "repetitions": 10,
+                "hold": 0.1,
+                "bottom": {
+                  "max_rise_above_hang": 0.02,
+                  "elbow_tolerance": 0.08726646259971647,
+                  "hold": 0.0
+                },
+                "height": 0.0
+              },
+              "caps": [
+                125.0,
+                160.0,
+                140.0
+              ],
+              "horizon": 30.0,
+              "low": [
+                0.0,
+                -2.8797932657906435,
+                -0.7853981633974483
+              ],
+              "high": [
+                2.530727415391778,
+                0.0,
+                0.3141592653589793
+              ],
+              "trunk_lean_min": -0.4363323129985824,
+              "trunk_lean_max": 0.4363323129985824,
+              "theta0": [
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966,
+                -1.5707963267948966
+              ],
+              "omega0": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "slew": [
+              600.0,
+              800.0,
+              600.0
+            ],
+            "speed": [
+              150.0,
+              240.0,
+              240.0
+            ],
+            "acceleration": [
+              1500.0,
+              2400.0,
+              2400.0
+            ],
+            "forearm": 35.0,
+            "initial_moments": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "environment": {
+        "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+        "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "packages": {
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "casadi": "3.8.2"
+        },
+        "ipopt": "3.14.19",
+        "linear_solver": "mumps",
+        "sources": {
+          "__init__.py": "f1c67b1f9173c8b533dfdb41279233ca3cb4c2abc302868e9170f07a5d5f6d72",
+          "__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+          "analysis/__init__.py": "32fe90973b1229aa3787c9556fa9ba0da2555e3c1efd6520418fe3db5ebdb4d7",
+          "analysis/compare.py": "3e90df04cb110c39922c27dfd1ec80122b4ffb2609b2cd43ca66d21f9d2dad8a",
+          "analysis/results.py": "023a8427311e185e128fa1171beb426f5840390a0354059a7a6d4ea0bb394b57",
+          "cli.py": "f8313c65bfa7f89609a2db1e4c47348f984c03a5487d388f3a1f977d3869b5eb",
+          "experiments/__init__.py": "9f0bc3ded7b2dbcb7fb3589f20c0459c2edf55b1f2f9611943178427222a3610",
+          "experiments/config.py": "2a79090fa4fee28b9b1cc85152d9d8896bb123268f36b64dd282710cba68c486",
+          "experiments/routes.py": "d0d3a005425effa697348652f1c6e89a026d3ca66582e93178609da11a82123b",
+          "experiments/runner.py": "00fc102a0b3f714ed349c09943544e66b9a39e3f532d3129cf208f9cc81668ad",
+          "experiments/seeds.py": "b14066a0a69a5240576a105cb00c4f11697efcf669e32edebc9daea08fae85a0",
+          "experiments/stages.py": "6bb288e14f141c868961ff5c11b0f53112d71fa6258dbdd12ddd86813725d8d8",
+          "model/__init__.py": "6fea5ddf06c7941ff2dcc2c57464267c2b348ca928ce1fc83a6555e508074543",
+          "model/control.py": "c7f200d99d0402fc710e09b49fb7a769f0aa1a3321ed5b5b0f6bb960130ebba0",
+          "model/events.py": "3d598ae5045d364196bc2f57c7799a7dfe6c028476a76df44872ae1ac0a4ad70",
+          "model/mechanics.py": "5f9fa657f9b926c981e79418995ee235572b23d484971320acfbd412add07a9c",
+          "model/metrics.py": "372dae2cac413c1c53fb4670e3df6b6e0788de775ac5167fc155005dcf9fb9da",
+          "model/protocol.py": "8f176c21f4ce5c494e45a358612cc6c176c62868597eaf89704ede71e6b02bec",
+          "model/simulation.py": "c47abf4b899674dd62ac44f3bcbc4d23857d8da32424cc0cc59b1eeb901a78cc",
+          "model/specs.py": "4a7f56cdffea5bfdcb9d381677e6e8389d89ad8ae8155d4b4e7d80d5497c893d",
+          "ocp/__init__.py": "6a01175b5952ffe64f014f8060bca0cbae6e227e3e16a9a34d30d3aeaa5d066c",
+          "ocp/hip_constraints.py": "f8dd8fd55d2508e83f74f57250333ac52bc04960a5e3800eb4dcc8d752deadc9",
+          "ocp/initialization.py": "a24c158c83d3d56b9f006fb0a7a4078338b6e65a80f0218c46359542d2ea5198",
+          "ocp/mesh.py": "26aa26a1f7e41acffd24df154b527338e91c88b1450c9e9a593e58043f1c685f",
+          "ocp/radau.py": "bdb474d0073afbb898808ecd7caa3146869c7e80a707fb4b9d3b9bc16ef20724",
+          "ocp/transcription.py": "58e0160a805b2c81c9f3529704f9c6e373be3fb8aa308f63952b6403f19d5356",
+          "records.py": "f9b479072b679504a7829703770b8b9aa5b65bf996b4ba73a3f7c7cb0cfb09dd",
+          "solver/__init__.py": "a0afa1b89a98e6e717e7fb5612c4524de4c900fd575c55ee01c3a40f43b3b068",
+          "solver/ipopt.py": "43adf0e1e755bede8d90fb838cda9cc479b6539a56b1b65d76d510a04b3d8749",
+          "solver/jacobian.py": "a5d83a3c08adba88601b1db667b41dbee676906ef2b42366b64f084e23615c7f",
+          "solver/projection.py": "5a0757bfd4378e9e08000f0176363a5a838a4ba18df0606ac9b51657d5f884d9",
+          "storage/__init__.py": "aa04bb4e14d83a38b10e6694ba5baa9089ad27bd7f6963d2ed103569881cd4ce",
+          "storage/environment.py": "55f875ad9b968e35b646f77c055b9cdb5462dc95ebca90b46c4ffe333ce96614",
+          "verification/__init__.py": "60f90d44e75dff557226871f7da0807b2fcbb0ca2362bc7d980e041e4d5ebf5f",
+          "verification/extrema.py": "ed8d1b9b3eeec12c243c1e64f2906bc046406b986da855842da4aee4d1d17447",
+          "verification/hip_windows.py": "b1f0584dcde3381deab58f258a07a7374c2132d8f09e7125f0ecabbee1f7ffa3",
+          "verification/intervals.py": "a4fdb7a9e81c375b02d3fb5b7054036387b44aa3eda35d14fa7e21e9af31f797",
+          "verification/replay.py": "fd8a3dd538fa3c3e242ac3b0806c2e86b6b6b4dfb8a10a27ef91b3bf08c808f8"
+        },
+        "source_sha256": "023ae21c47e09b85fba6e02fb5ebf5b82d57c143022ad6fe070e1f0055f4b828",
+        "cpu_count": 20,
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1"
+        },
+        "config_sha256": "0d31bb6317dd584fa743e6966e964b11bd848aeafcd35f8c4559560c3dcc51d0"
+      },
+      "stages": [
+        {
+          "stage": "double_torque/prepare",
+          "reps": 2,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": null,
+          "guess_sha256": {
+            "durations": "e60fc0c1fa35a1bf3ce94104a61679358f5bd88d61c520d67819fe6821d51a59",
+            "t": "67f8b8af6fd0faf0d40c2dd76f4d28784ce52beceb6b9f047591ca795270c024",
+            "x": "d7a9572907eef037db395d3494b95c512dfff44035bd1aaaa59ea9c3f16e17de",
+            "u": "04b58af4b457636a527281e79c6cec509bb2f7d204b7274060273efa29b213fa"
+          },
+          "sha256": "58621a66bc5ac34cc260d8cb9a01a7cbae5fd26b323fd3b5163b47b4cf801cb7",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 520,
+          "budget": 520,
+          "primal_residual": 2.2746602859058385e-06,
+          "dual_residual": 0.025419206592649846,
+          "mesh": [
+            56,
+            5,
+            41,
+            28,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 803.4679559976024,
+          "torque2": 26479.34881917162,
+          "events": {
+            "first_top": [
+              0.9035746459681754,
+              1.0035746459681754
+            ],
+            "bottom": [
+              1.8174654232506626,
+              1.8174654232506626
+            ],
+            "second_top": [
+              2.616086021135957,
+              2.716086021135957
+            ]
+          },
+          "durations_s": [
+            0.9139063714104828,
+            0.1,
+            0.8045678742898659,
+            0.9395306730800823,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "9634b06669a1fb64335ae0fc8c1bf44b1dcb5378f81fa02298499bb1b22b1674",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_torque/torque_0",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/prepare",
+          "parent_control_sha256": "58621a66bc5ac34cc260d8cb9a01a7cbae5fd26b323fd3b5163b47b4cf801cb7",
+          "guess_sha256": {
+            "durations": "60712aa77e6313e49ff668e38a2ec514e2fed3aac8f84018bf67b3fc61bff026",
+            "t": "419030190bb46de4b20c1d5a0cb9683dbdda3e92a6849a0f650653ff272662e9",
+            "x": "b7f3c92f12ba25997fbdedda9556cc6083d35f3fb4c4a9b4a58e4744e983df56",
+            "u": "9fd5f2aadd9b0c353e94bee4d11804051b4c3c823b5b720246471f26e3b16b16"
+          },
+          "sha256": "047ba5d59a0fa84ed59f1eb0b6407eb6e9e417dfb0c87abf5b31def25fd5c66c",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": true,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 6.097664312143536e-06,
+          "dual_residual": 0.0036221670000665084,
+          "mesh": [
+            23,
+            5,
+            20,
+            24,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            1.237074863942891,
+            0.1,
+            0.8628279002973274,
+            0.8524284968375935,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "d12d1ad698a53810c370e156f22af65b6cfc73a63d215d2d40698dadd5534b12",
+          "outcome": "failed"
+        },
+        {
+          "stage": "double_torque/torque_0_remesh",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/torque_0",
+          "parent_control_sha256": "047ba5d59a0fa84ed59f1eb0b6407eb6e9e417dfb0c87abf5b31def25fd5c66c",
+          "guess_sha256": {
+            "durations": "b2a0d9174e2f9b5bff5f342c77c2e033c0d03bdb6e1840413b34194a46e013f5",
+            "t": "fbfd7ef6ac2c032c640868a535aaafb0f7770b62fcd2c348881c5bc2d7a5be83",
+            "x": "cc791bd6dc5369e6d87e4b490b27616f3bb85d7ddd6c4031a78a54f287a8d2f1",
+            "u": "6cf919358a3e2959ccadf7d735ba3af8c4ceedef2767e62c2c980c04451e500f"
+          },
+          "sha256": "f07f288b256712ccad86965ebb748a4250402e129ee6f57c8f75acbeee2f2ffd",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 100,
+          "budget": 100,
+          "primal_residual": 0.005665075294754018,
+          "dual_residual": 0.15631367902277732,
+          "mesh": [
+            31,
+            5,
+            20,
+            24,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 863.1032960255205,
+          "torque2": 31797.165211056432,
+          "events": {
+            "first_top": [
+              1.547127602477435,
+              1.647127602477435
+            ],
+            "bottom": [
+              2.500134292426556,
+              2.500134292426556
+            ],
+            "second_top": [
+              3.6476894967713007,
+              3.747689496771301
+            ]
+          },
+          "durations_s": [
+            1.549999877283577,
+            0.1,
+            0.9082784430631454,
+            1.0922600832110432,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "e0cdf6ae06d8fc24c86904affc02cd2032b73a68194c2163877159f9a8ffef22",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_torque/torque_1",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/prepare",
+          "parent_control_sha256": "58621a66bc5ac34cc260d8cb9a01a7cbae5fd26b323fd3b5163b47b4cf801cb7",
+          "guess_sha256": {
+            "durations": "60712aa77e6313e49ff668e38a2ec514e2fed3aac8f84018bf67b3fc61bff026",
+            "t": "419030190bb46de4b20c1d5a0cb9683dbdda3e92a6849a0f650653ff272662e9",
+            "x": "b7f3c92f12ba25997fbdedda9556cc6083d35f3fb4c4a9b4a58e4744e983df56",
+            "u": "9fd5f2aadd9b0c353e94bee4d11804051b4c3c823b5b720246471f26e3b16b16"
+          },
+          "sha256": "cf6c887ea94017d20f9c25bf715791538ebf220540e3a76cc282ed7a621c454a",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": true,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 0.0008405448034691787,
+          "dual_residual": 374.87199629173654,
+          "mesh": [
+            46,
+            10,
+            40,
+            47,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            2.87750574373142,
+            0.1,
+            1.485824432800208,
+            1.3891748236961252,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "8e4cee0bb4f7d36f9cfb6d346f5c52b7397c48a71def4084dacf93f4d0f8f98d",
+          "outcome": "failed"
+        },
+        {
+          "stage": "double_torque/torque_1_remesh",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/torque_1",
+          "parent_control_sha256": "cf6c887ea94017d20f9c25bf715791538ebf220540e3a76cc282ed7a621c454a",
+          "guess_sha256": {
+            "durations": "ee2aec4b7ba4dcf4ecb3eabb222848d2beebc9e26c558a95ecbb604ce3c8c3fc",
+            "t": "0a304806def26b99a47220825b520496bb98e53d816f715eab375c76cb2cfe89",
+            "x": "b33bb78beae12f960606f2360d7fc92942729a6374c4564dee45707594d4920a",
+            "u": "d0dfaf3ae50b4055ed0a54143fb815d09dc0d7534ffe4b42bb3429f04cb84ffe"
+          },
+          "sha256": "8d586328462d178346b1f0b24d98501e6c7d32ce612b442ebaf5ed143b000cbb",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 100,
+          "budget": 100,
+          "primal_residual": 0.0001528058752608974,
+          "dual_residual": 0.1577395906416084,
+          "mesh": [
+            116,
+            10,
+            73,
+            68,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 862.5290727227328,
+          "torque2": 40011.86534337327,
+          "events": {
+            "first_top": [
+              2.899023308523598,
+              2.999023308523598
+            ],
+            "bottom": [
+              4.542851100894728,
+              4.542851100894728
+            ],
+            "second_top": [
+              5.874136095194371,
+              5.97413609519437
+            ]
+          },
+          "durations_s": [
+            2.899998952809853,
+            0.1,
+            1.6368528317401043,
+            1.2381469367750169,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "c81e4afc751e48d2168ef8ecc72ede1a07678a98e7db56e8f3e9110ee4bd9770",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_torque/torque_2",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/prepare",
+          "parent_control_sha256": "58621a66bc5ac34cc260d8cb9a01a7cbae5fd26b323fd3b5163b47b4cf801cb7",
+          "guess_sha256": {
+            "durations": "60712aa77e6313e49ff668e38a2ec514e2fed3aac8f84018bf67b3fc61bff026",
+            "t": "419030190bb46de4b20c1d5a0cb9683dbdda3e92a6849a0f650653ff272662e9",
+            "x": "b7f3c92f12ba25997fbdedda9556cc6083d35f3fb4c4a9b4a58e4744e983df56",
+            "u": "9fd5f2aadd9b0c353e94bee4d11804051b4c3c823b5b720246471f26e3b16b16"
+          },
+          "sha256": "cf6c887ea94017d20f9c25bf715791538ebf220540e3a76cc282ed7a621c454a",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": true,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 0.0008405448034691787,
+          "dual_residual": 374.87199629173654,
+          "mesh": [
+            46,
+            10,
+            40,
+            47,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            2.87750574373142,
+            0.1,
+            1.485824432800208,
+            1.3891748236961252,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "05549c06c4dc65d2e3fa1ed67213f32133cafc3c372248eda58bbaf9d003bd6f",
+          "outcome": "failed"
+        },
+        {
+          "stage": "double_torque/torque_2_remesh",
+          "reps": 2,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "double_torque/torque_2",
+          "parent_control_sha256": "cf6c887ea94017d20f9c25bf715791538ebf220540e3a76cc282ed7a621c454a",
+          "guess_sha256": {
+            "durations": "ee2aec4b7ba4dcf4ecb3eabb222848d2beebc9e26c558a95ecbb604ce3c8c3fc",
+            "t": "0a304806def26b99a47220825b520496bb98e53d816f715eab375c76cb2cfe89",
+            "x": "b33bb78beae12f960606f2360d7fc92942729a6374c4564dee45707594d4920a",
+            "u": "d0dfaf3ae50b4055ed0a54143fb815d09dc0d7534ffe4b42bb3429f04cb84ffe"
+          },
+          "sha256": "8d586328462d178346b1f0b24d98501e6c7d32ce612b442ebaf5ed143b000cbb",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 100,
+          "budget": 100,
+          "primal_residual": 0.0001528058752608974,
+          "dual_residual": 0.1577395906416084,
+          "mesh": [
+            116,
+            10,
+            73,
+            68,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 862.5290727227328,
+          "torque2": 40011.86534337327,
+          "events": {
+            "first_top": [
+              2.899023308523598,
+              2.999023308523598
+            ],
+            "bottom": [
+              4.542851100894728,
+              4.542851100894728
+            ],
+            "second_top": [
+              5.874136095194371,
+              5.97413609519437
+            ]
+          },
+          "durations_s": [
+            2.899998952809853,
+            0.1,
+            1.6368528317401043,
+            1.2381469367750169,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "d9f8584d9ba5e230dc3d01b04ebde6240dccb9fb9e6ec866052b5d64c135dd06",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_best/prepare",
+          "reps": 2,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": "single_work_derived/polish",
+          "parent_control_sha256": "0d4f1616cfe4447fcfde2263b44266a11bac1ff01a94a9c7bc88da43a6e1a3d2",
+          "guess_sha256": {
+            "durations": "c3e9dc31c8482b57c25f59dd914ec53806673e7ddcb3c8e89c4409c019b4705c",
+            "t": "1ddebaa3292739b8042f84591ef4c91859c3d2c089541fb03b20fc2cd8109a51",
+            "x": "d1c4abbac78962897d0d63c57c9fad729fa2960277ce246912a140afc13726af",
+            "u": "cc6984f0a6b1db283c2df55798d60b76ac2a8576dd6621276bfc8272f35a6312"
+          },
+          "sha256": "c911f81dea0b210328d9ef7e4bfd024e1f163e108e956639042c644653c99863",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": false,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 520,
+          "budget": 520,
+          "primal_residual": 1.467768626639554e-07,
+          "dual_residual": 9.678239451006701e-05,
+          "mesh": [
+            58,
+            5,
+            27,
+            44,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            2.842184644981176,
+            0.1,
+            1.3813140592211064,
+            1.5186859410622338,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "9cecbbcb161d5278050ba8a4954f5e4422b0eeb79f55c2bd15b195bc4c1a1279",
+          "outcome": "failed"
+        },
+        {
+          "stage": "double_work_best/prepare_remesh",
+          "reps": 2,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": "double_work_best/prepare",
+          "parent_control_sha256": "c911f81dea0b210328d9ef7e4bfd024e1f163e108e956639042c644653c99863",
+          "guess_sha256": {
+            "durations": "5a3d42bfd6e27a6b5aa8e7f0aaa9f020eea7ef5cc484a022ff012694f9271ba4",
+            "t": "ac75e6cb282538bda9aed55e0442d537e7a9aa5e7761032e3ad2592980da022a",
+            "x": "deb8d621a05165b3e4129abc633dd19a7a7dbc18cf46e4197978374fafb96b81",
+            "u": "f78963b067e59bfb9ac0dcd839cc4d443beff8faded921a3ffae0572111fc7cd"
+          },
+          "sha256": "f40e509ad4efc7629e36647506d02eaab2625efc56828b0c25a337e8d02b9dd9",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 130,
+          "budget": 130,
+          "primal_residual": 1.241640365856611e-06,
+          "dual_residual": 0.00010100346466022033,
+          "mesh": [
+            58,
+            5,
+            34,
+            44,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 866.6118316169686,
+          "torque2": 36326.94261663632,
+          "events": {
+            "first_top": [
+              2.876814073737817,
+              2.9768140737378173
+            ],
+            "bottom": [
+              4.043734063699212,
+              4.043734063699212
+            ],
+            "second_top": [
+              5.876548802197396,
+              5.976548802197396
+            ]
+          },
+          "durations_s": [
+            2.8844430393117664,
+            0.1,
+            1.3970400011083102,
+            1.5029596285759461,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "1ff5063cb2baefcf3ec724806d4eb15e56453d3360c44cce72cfe3a445e433b5",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_best/work_0",
+          "reps": 2,
+          "mode": "work",
+          "origin": "free",
+          "parent": "double_work_best/prepare_remesh",
+          "parent_control_sha256": "f40e509ad4efc7629e36647506d02eaab2625efc56828b0c25a337e8d02b9dd9",
+          "guess_sha256": {
+            "durations": "4ba653850d3c4202502cf6dc82984fc5f279aaa5d4a61b77a5d19661aa5f7435",
+            "t": "c1be7ef887e6dd09ead7f8796462db9a5a72c8981d518c49cc0d4e5fdecf05c2",
+            "x": "5a0c970dde0eba09bd3ce7e8589cab7c517f84ac73059bf02de621524c2a041a",
+            "u": "68cf3fdcf9da82296e9d7ad7d4e15984bdbdb61107c4fa5db51cb70412ac5114"
+          },
+          "sha256": "ea108aeb72f80792d04ea7dcf1480dbf254f2efb96f2b5010da19893d809527b",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 0.00015290563592529338,
+          "dual_residual": 0.1901032274818999,
+          "mesh": [
+            58,
+            5,
+            35,
+            37,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 669.0699050007754,
+          "torque2": 81953.63534071404,
+          "events": {
+            "first_top": [
+              2.8962898710969296,
+              2.9962898710969297
+            ],
+            "bottom": [
+              4.003479394749734,
+              4.003479394749734
+            ],
+            "second_top": [
+              5.222825359838846,
+              5.322825359838846
+            ]
+          },
+          "durations_s": [
+            2.8992173063136883,
+            0.1,
+            1.0936378836568672,
+            1.1326993675454025,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "11a31889bd060823a8e9ca5f5dda53f481fad8f25d0a184bb93d8e30aaad623f",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_best/work_1",
+          "reps": 2,
+          "mode": "work",
+          "origin": "free",
+          "parent": "double_work_best/work_0",
+          "parent_control_sha256": "ea108aeb72f80792d04ea7dcf1480dbf254f2efb96f2b5010da19893d809527b",
+          "guess_sha256": {
+            "durations": "7ca375b94f75c6f05d5fb6b509a513773a5ead81638e91586632ae0c40d1141b",
+            "t": "6622af26300d36c937650fe4227fb311a3185bbdb4ebf6574a948cffaa7505ce",
+            "x": "d898841b1d7d67d0af59e78e1456f7aa99eed7efb4d0dc8415e0ae8984b90baa",
+            "u": "b81fe7ad2c7c3f11d1f9f392f64a49380b6d6d85de00b2833be33139b163a085"
+          },
+          "sha256": "b3f3cdb031e0b705f65a18fbed76ac9caa02d4a6a98520d4fcffaffea76e5fa3",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 1.1361701091061605e-07,
+          "dual_residual": 0.00038300904898283506,
+          "mesh": [
+            116,
+            10,
+            54,
+            56,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 691.0954217201931,
+          "torque2": 89296.18915508631,
+          "events": {
+            "first_top": [
+              2.895262474561245,
+              2.9952624745612453
+            ],
+            "bottom": [
+              4.32312264017661,
+              4.32312264017661
+            ],
+            "second_top": [
+              5.4940944121840465,
+              5.594094412184046
+            ]
+          },
+          "durations_s": [
+            2.8964684673180283,
+            0.1,
+            1.3354026681208262,
+            1.1637738943165565,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "838f56ec08c12ebac479743e065db8234448ae22fce9b6c6e01d319b41305caa",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_original/prepare",
+          "reps": 2,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": "single_original/polish",
+          "parent_control_sha256": "7762f5d0d3be61d91df9abae5c032504fdb8bea86bce47d9cd843b5e90b7026c",
+          "guess_sha256": {
+            "durations": "f143955f438c56b4e71d34b6a788286b3ec6a92b4afc3ac9d8f7b24d9cdc6bbd",
+            "t": "ea05cd0c42d7b7098018ee154fd01ced3b05af8fa27538b0df0b3389651db20c",
+            "x": "9163e7fcc8cf3b2de6e0c576cf7f6f1f4fa572c5650c6074d4b5d464ee4e87d7",
+            "u": "047824bb7dc2f5f99141f77577b63222a510d485044633249c08bf2ebf3892e3"
+          },
+          "sha256": "b15cfd5a7faae551c13f83833e6ab3206c52483c43f18af43eda74708c490149",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 520,
+          "budget": 520,
+          "primal_residual": 0.00023076654540932218,
+          "dual_residual": 0.007833645320644678,
+          "mesh": [
+            58,
+            5,
+            27,
+            44,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 884.8521452371583,
+          "torque2": 31949.73261423517,
+          "events": {
+            "first_top": [
+              2.8810073868037884,
+              2.9810073868037885
+            ],
+            "bottom": [
+              3.7994435021124175,
+              3.7994435021124175
+            ],
+            "second_top": [
+              5.350102185452233,
+              5.4501021854522325
+            ]
+          },
+          "durations_s": [
+            2.8961173011330192,
+            0.1,
+            1.1270396875357946,
+            1.2319939504531623,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "909fb04e6f218763e33a2dd9e060fca8ddc1b8fb8e30bedaf93b4c596df81230",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_original/work_0",
+          "reps": 2,
+          "mode": "work",
+          "origin": "free",
+          "parent": "double_work_original/prepare",
+          "parent_control_sha256": "b15cfd5a7faae551c13f83833e6ab3206c52483c43f18af43eda74708c490149",
+          "guess_sha256": {
+            "durations": "2f106d55fa52de95c7b1683ccdc6dca2b1734b0f0ac3df0be008e963609ce43c",
+            "t": "ea94e46d2ead394923f45bf6a8937988c189aa00902665039b485604a51c45be",
+            "x": "0676576f59096b66fc08dcc877c36915a9a8e94dbc8671f6bec618521a314069",
+            "u": "d0acc656cf1e47c5e866d95a2961f165a9f1be635b81c5c194369b4c1b04f004"
+          },
+          "sha256": "890d7bac2d4f1a2d89ab18d2ebdb3b71e757235269c55a6a152f2ccd7738f468",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 6.588425922049446e-06,
+          "dual_residual": 0.00030733775926325045,
+          "mesh": [
+            58,
+            5,
+            28,
+            31,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 674.7686618160521,
+          "torque2": 76881.52389161965,
+          "events": {
+            "first_top": [
+              2.8787145841313464,
+              2.9787145841313465
+            ],
+            "bottom": [
+              3.9666640628190852,
+              3.9666640628190852
+            ],
+            "second_top": [
+              5.117215058274735,
+              5.217215058274735
+            ]
+          },
+          "durations_s": [
+            2.8812093309559432,
+            0.1,
+            1.0037821052400755,
+            1.134519421413891,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "9248d462dae02028a0443af4030d8bfd60851819e082cdaa18ef1523e74b21ae",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "double_work_original/work_1",
+          "reps": 2,
+          "mode": "work",
+          "origin": "free",
+          "parent": "double_work_original/work_0",
+          "parent_control_sha256": "890d7bac2d4f1a2d89ab18d2ebdb3b71e757235269c55a6a152f2ccd7738f468",
+          "guess_sha256": {
+            "durations": "6edf1b33771e981b539e633ef6a6a8fca303d0256d2df4f16575335d98cab7a7",
+            "t": "433b1ccc1e9b2b4a1aa4b0728d002e3cb837bed1ea18842068cfcab90152c2d4",
+            "x": "b38145c67652fca600aecb5e715c3d607f81aded6a842d66199ad55571252efa",
+            "u": "b8af3448247503def534a620194090847d40e1a3ece038462296eac966c8a468"
+          },
+          "sha256": "95e13e00c29bba3688890ff05dd7b1072e012ad2143b6347f8d1f461fa2e2cf2",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": true,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 4.165091921137787e-06,
+          "dual_residual": 0.0003139752584084411,
+          "mesh": [
+            116,
+            10,
+            50,
+            56,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            2.8749447811638698,
+            0.1,
+            1.2731065208112018,
+            1.1883757361189085,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "4d601752ff9e59b67b3d6681724671925eb742fb668c9574692b135b6be2f540",
+          "outcome": "failed"
+        },
+        {
+          "stage": "double_work_original/work_1_remesh",
+          "reps": 2,
+          "mode": "work",
+          "origin": "free",
+          "parent": "double_work_original/work_1",
+          "parent_control_sha256": "95e13e00c29bba3688890ff05dd7b1072e012ad2143b6347f8d1f461fa2e2cf2",
+          "guess_sha256": {
+            "durations": "3955f45d09654cee544d8a2859c25a56a049cac14b749cbfbd2b1312e3bf3a1e",
+            "t": "bc247b2c998648777eaf687e1ccd4df904be5c215aa76a91e8a6754ad506ba53",
+            "x": "59cff3f26098685ce2d4f3749b1fa0104fea4c48be1b546106eb5f474f6f9086",
+            "u": "2c497896351ee48b61efc5abb162f5a34bebfbef5e6971b0f3ec2b63a1afdcdf"
+          },
+          "sha256": "f9e28feda5113cb8c625ca936b016a80dd7d271d892011a6bac9bbc5ccfe0022",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 100,
+          "budget": 100,
+          "primal_residual": 8.261490284322548e-05,
+          "dual_residual": 0.011211140873771275,
+          "mesh": [
+            116,
+            10,
+            63,
+            56,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 763.865527597449,
+          "torque2": 76709.91781736056,
+          "events": {
+            "first_top": [
+              2.860188302370721,
+              2.960188302370721
+            ],
+            "bottom": [
+              4.472835857189618,
+              4.472835857189618
+            ],
+            "second_top": [
+              5.76668445909307,
+              5.86668445909307
+            ]
+          },
+          "durations_s": [
+            2.861325805383193,
+            0.1,
+            1.5152137778419468,
+            1.2913276451516262,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "890aac9da9cd66a8b3de58fd5bf46f2ccb6d01b51bda5e0bd4b3a79acb3ebe1d",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_direct/coarse",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_direct/prepare",
+          "parent_control_sha256": "38730cd34e0ab5b4ddf7f8d12ed1681c44d51b568b8d19546f8ded9a2965ae96",
+          "guess_sha256": {
+            "durations": "4af2f9332b4852f9b5312ae6f8d52ba90dc806d23a1e12d062cbd6680fcd54c5",
+            "t": "e086776a2df297a8136810931eec4e7e9b2d243facabea4021a3ad6a957f491c",
+            "x": "1151efdfe51cf5417ffa3e32ab315d734cb023671bd1bb03c1dae380759946ac",
+            "u": "6d38c80d1672178e46e4ee3f63f8eb6654b27b68aea7945ea5abcd015d84f0d5"
+          },
+          "sha256": "d3470b185733187b07b384c279fa9044caec96e39fd7d3d526e85e6a5cb208b4",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 0.0003384086842004308,
+          "dual_residual": 0.006994471177005301,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 412.20525215077544,
+          "torque2": 8493.465591423605,
+          "events": {
+            "first_top": [
+              2.410138353875312,
+              2.510138353875312
+            ]
+          },
+          "durations_s": [
+            2.412569465698776,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "75bb5fc493dadef7ee00ccf4498cb33508362ab7c75e3756b189a4ec200cfd31",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_direct/fine",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_direct/coarse",
+          "parent_control_sha256": "d3470b185733187b07b384c279fa9044caec96e39fd7d3d526e85e6a5cb208b4",
+          "guess_sha256": {
+            "durations": "558625080c9e7316ba0234b7b2abe1a02e7df8b0ffcec36a8166e9d21530f742",
+            "t": "fda37cbb44939d2840aff8725a57328a79c106c1fbb7886620eacbf7653e2a02",
+            "x": "afa208ec7b2d70a7810e91d632664e4d53b334b202dbd0ccc430d21b7bda7d11",
+            "u": "b8d01ab55739f30be13b0d5f7bede24ebc790ceb98b65dbb7f1ef0b190490e68"
+          },
+          "sha256": "7cfb378ad2e89385c0cba63b37b025c6954bde4dc5544dbf4c750f4bc6d04554",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 1.1915493945691136e-06,
+          "dual_residual": 1.9664105501631604e-05,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 409.54057316931886,
+          "torque2": 8348.346647873237,
+          "events": {
+            "first_top": [
+              2.403501715677032,
+              2.5035017156770323
+            ]
+          },
+          "durations_s": [
+            2.4041191772616806,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "1b773f2bf274d58c1acf6409f44d4aa7b3d400e19a3b3f6fe39c61bd0e0e0580",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_direct/polish",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_direct/fine",
+          "parent_control_sha256": "7cfb378ad2e89385c0cba63b37b025c6954bde4dc5544dbf4c750f4bc6d04554",
+          "guess_sha256": {
+            "durations": "803f068e3f04e7c3e8b5733a3a03de24504a0509428d32ad678348a7db724d47",
+            "t": "977f973c18da9da440393f8764b1ae99abe10c7ff7743ad508edcd8fd192c1ca",
+            "x": "126319157932391833c0335b87f8421f6a879b5e05cf8fda15cc53545cce5e0c",
+            "u": "59d29cfba0ad46b93936cd3ba36124f23d58da59cc271eee72d8b1eef867aa37"
+          },
+          "sha256": "82b610bd814fa032c1ba32fcb7154cf84a2472f3a4c49dae4d9042dda52432dd",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 6.557921525818244e-07,
+          "dual_residual": 0.00010252421557699625,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 408.9915651241026,
+          "torque2": 8304.214378179926,
+          "events": {
+            "first_top": [
+              2.3961928873139913,
+              2.4961928873139914
+            ]
+          },
+          "durations_s": [
+            2.3963576339201884,
+            0.1
+          ],
+          "continuation": false,
+          "polish": true,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "12eb709e208dfc673f134ab7964eba3bf03d16bfc57875ae98c5b153865dbe26",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_direct/prepare",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": null,
+          "guess_sha256": {
+            "durations": "58a945c3ecf6ed178374821d955b82d0c9c710d8b3332cc0c971b3662c7f6b46",
+            "t": "30d9ca240edb21e8c42ede050d7810bae4a60f8d13f1b9bf2bd007081150e67f",
+            "x": "b38109d445cb18eccb4c3e50d96707db7c67118b1b82d1cd53f3547e16930614",
+            "u": "8aa01aabc92db2f90ff1ad773b41d39fae8e25472e3ca428f60d9bf417089d18"
+          },
+          "sha256": "38730cd34e0ab5b4ddf7f8d12ed1681c44d51b568b8d19546f8ded9a2965ae96",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 0.0009897874223838699,
+          "dual_residual": 0.018267109913657043,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 418.8983698608689,
+          "torque2": 8780.220928386425,
+          "durations_s": [
+            1.6475839143585327,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "e948dbd09e5e5815d9a548b2be4baede256782059973a575d791dca27ef5aed3",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "single_original/coarse",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_original/prepare",
+          "parent_control_sha256": "914afc149d6cf42dcb797d86b77240990e9ef7077141e81060f15697f54ab55a",
+          "guess_sha256": {
+            "durations": "7cf62e904cc35682a0452fadbfb429d5fa45026fcb40ea6a86eddef06b33e81d",
+            "t": "4dba21fd60832ef409802afedd78288dcbc1c25ab05af959af39586a2a48877d",
+            "x": "790b1bdfa9d3b040d5dedef8b3924846595ca12462759286545deffffb9a6cf1",
+            "u": "a4051bbc67cffd81b3d94eccb380a20ca64d2fd4f4f14dba919ba9e8b6ad6225"
+          },
+          "sha256": "5d1160e78934b682459d694059e030bcee4f08c8699ef3be93e7364055767789",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 3.5669624157463886e-05,
+          "dual_residual": 4.787246828648545e-05,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 408.42825706461844,
+          "torque2": 8540.517069673493,
+          "events": {
+            "first_top": [
+              2.823961210260107,
+              2.923961210260107
+            ]
+          },
+          "durations_s": [
+            2.826679983846682,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "01ba9b18000c95e97959438d0a4bb8c1e2aa0d3a7d140ee1123cc575574cd3ed",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_original/fine",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_original/prepare",
+          "parent_control_sha256": "914afc149d6cf42dcb797d86b77240990e9ef7077141e81060f15697f54ab55a",
+          "guess_sha256": {
+            "durations": "7cf62e904cc35682a0452fadbfb429d5fa45026fcb40ea6a86eddef06b33e81d",
+            "t": "4dba21fd60832ef409802afedd78288dcbc1c25ab05af959af39586a2a48877d",
+            "x": "790b1bdfa9d3b040d5dedef8b3924846595ca12462759286545deffffb9a6cf1",
+            "u": "a4051bbc67cffd81b3d94eccb380a20ca64d2fd4f4f14dba919ba9e8b6ad6225"
+          },
+          "sha256": "e3b5d5496927ec447986818dd2b51a59859ed8efb35dcde18bfdd7960d82d0b5",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 5.3676064482033325e-08,
+          "dual_residual": 4.528634647558679e-05,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 406.1130321171727,
+          "torque2": 8361.611609967322,
+          "events": {
+            "first_top": [
+              2.898404000924839,
+              2.998404000924839
+            ]
+          },
+          "durations_s": [
+            2.8990109147339234,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "35f75141a296251bb8342e535754642ac34fa7d52b93d79462e6e05f512e0fc3",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_original/polish",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_original/fine",
+          "parent_control_sha256": "e3b5d5496927ec447986818dd2b51a59859ed8efb35dcde18bfdd7960d82d0b5",
+          "guess_sha256": {
+            "durations": "d18a0f2f0a281649bff5caab81c6e884a337fb03a6dd4cda6bcefade3bc9223d",
+            "t": "76a5562c9fc640ac23fbe7731de99b2c596c9e9d758585e808d142716b4f5f0a",
+            "x": "665133ff38f50cf643e670eaac16ee02a8036534cb48ae8c2f3952f478081863",
+            "u": "a3e396cc1ff4ca4841efb50a010b66a5ca4a545b57493f418335d392a6e2fcc1"
+          },
+          "sha256": "7762f5d0d3be61d91df9abae5c032504fdb8bea86bce47d9cd843b5e90b7026c",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 4.513462492639064e-09,
+          "dual_residual": 0.0004144477263328169,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 406.4863633451374,
+          "torque2": 8259.102971210032,
+          "events": {
+            "first_top": [
+              2.8998399789981004,
+              2.9998399789981005
+            ]
+          },
+          "durations_s": [
+            2.8999998536796276,
+            0.1
+          ],
+          "continuation": false,
+          "polish": true,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "311398ce031948dbd5da40e1a06225beeec991ca3e10433e2e170269f0c9e23b",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_original/prepare",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": null,
+          "guess_sha256": {
+            "durations": "58a945c3ecf6ed178374821d955b82d0c9c710d8b3332cc0c971b3662c7f6b46",
+            "t": "30d9ca240edb21e8c42ede050d7810bae4a60f8d13f1b9bf2bd007081150e67f",
+            "x": "79866883b310c5875ddb587292f508dba16e69aa5659c2e037d4f0a3e0809840",
+            "u": "8aa01aabc92db2f90ff1ad773b41d39fae8e25472e3ca428f60d9bf417089d18"
+          },
+          "sha256": "914afc149d6cf42dcb797d86b77240990e9ef7077141e81060f15697f54ab55a",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 0.0002118979234744245,
+          "dual_residual": 0.006083371710707947,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 410.54897185358726,
+          "torque2": 8471.135363469302,
+          "durations_s": [
+            2.892679035218882,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": true,
+          "interrupted": false,
+          "record_sha256": "9bd18fbad8ff9c6145b2c5c2d12c7d864270b3ddd2cbbc5303e19cf7ecd4aa93",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "single_work/feasible",
+          "reps": 1,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": null,
+          "sha256": "6d2791bd69c66b615396db28ad49754c082aa71d88eadf220c81b03c000c747e",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 650,
+          "budget": 650,
+          "primal_residual": 0.20158220819553807,
+          "dual_residual": 531868.3589892002,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 468.2553727477575,
+          "torque2": 32038.26124436314,
+          "durations_s": [
+            2.8726183741609463,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "6fe5bbee1b3b9b649b7b47253fa20be689ca1017abf3defdf91c7b053ee58ee2",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "single_work/work",
+          "reps": 1,
+          "mode": "work",
+          "origin": "free",
+          "parent": "single_work/feasible",
+          "parent_control_sha256": "6d2791bd69c66b615396db28ad49754c082aa71d88eadf220c81b03c000c747e",
+          "guess_sha256": {
+            "durations": "da8b6a066cecbbc1fa9c6e8b593abf72775e0e9044a94681dc7468a8278a1fdc",
+            "t": "18ad9f165938ea9d8e2d6679441d4790365254d05c860a171d049426dcf5782d",
+            "x": "ae54bacda1d4b7360abdd707e6a7e709378b047f1f29831ae4a063d8bf3ae809",
+            "u": "d7dc1f39790a95cf263c5f0af6cc58339d464ea5481d173d1e6f88c265ea56e0"
+          },
+          "sha256": "2618ab96f9c2f4bed357aafb11500f05ce5c133e65628cd5b1d7eae9944a6bda",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 7.023441472853165e-08,
+          "dual_residual": 3.6730888120028416e-05,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 358.7176252336218,
+          "torque2": 32707.828541430867,
+          "events": {
+            "first_top": [
+              2.709224142403926,
+              2.809224142403926
+            ]
+          },
+          "durations_s": [
+            2.714122337802857,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "3a4fb0e28eab91dc60fb312f2928892615e9f3458e4a1ffb44c120aea9efe051",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_work_derived/coarse",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_work_derived/prepare",
+          "parent_control_sha256": "882c8a2fa26dbf4afc0ed68737d493d96688f59cc0f4ffd26753c048c8f3cb0d",
+          "guess_sha256": {
+            "durations": "fec77106dc7d30ed2d630db42446fe2c2a2860a3d39d66cef7de211f97e354f3",
+            "t": "14a961918f1563dbfbb181af9c24bc7c01cee7089b83abb8eba6edccf3318306",
+            "x": "fe2d88b4bf57c256c666a1cc736e5c2b4ebcaae3e78c642fae48b34bf5b214bb",
+            "u": "95f4f1d1d1da3d80a5c86c57d63a65192f12a4de42572af66b1e73c9db82535b"
+          },
+          "sha256": "2e9b5674785c4b76e39f629705772dca5a73d4911202a1f4e4489a9a697d32e0",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Solve_Succeeded",
+          "iterations": 397,
+          "budget": 500,
+          "primal_residual": 1.045192071780221e-08,
+          "dual_residual": 1.213765008181141e-07,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 410.0593211630569,
+          "torque2": 8421.691997623515,
+          "events": {
+            "first_top": [
+              2.7392027226260485,
+              2.8392027226260486
+            ]
+          },
+          "durations_s": [
+            2.741545860210031,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "b9263f75887719e43056b95c8940db96c5dfa08b857c746fac27f19f0acfd480",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_work_derived/fine",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_work_derived/coarse",
+          "parent_control_sha256": "2e9b5674785c4b76e39f629705772dca5a73d4911202a1f4e4489a9a697d32e0",
+          "guess_sha256": {
+            "durations": "0ca749fecad73c18a470cf495679e00fd64ace678046c69ae9c98b070ac2dad4",
+            "t": "1f3a6e4fa65843282236c428370c5bf418c4ad4db26803fbef24aaf6e5edb5ed",
+            "x": "bd86d66e6cd39e1cd4a1b9d62c6a6563f722d6f9e6ca2a5efc3219dcde681d4f",
+            "u": "50785c1b5499ed8acb3b68caef46de69fd5a808824cbe969046dd80076fda8df"
+          },
+          "sha256": "a417578dcd4786103684ef96ad8a9161582148931467b7813fc7df7068adeb77",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 2.5262575040763124e-06,
+          "dual_residual": 2.0803136442111607e-05,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 408.2790824201324,
+          "torque2": 8306.009301000868,
+          "events": {
+            "first_top": [
+              2.7398458379951705,
+              2.8398458379951705
+            ]
+          },
+          "durations_s": [
+            2.7404445879781676,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "56af15c5280780b183bd062b18c7edfd9f56da46efc3f3b6dee25026caea892d",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_work_derived/polish",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_work_derived/fine",
+          "parent_control_sha256": "a417578dcd4786103684ef96ad8a9161582148931467b7813fc7df7068adeb77",
+          "guess_sha256": {
+            "durations": "00889e2b0af9b1423015c85db6349ac50019d161ba57e13c38a7fb7eedb427b2",
+            "t": "3c921a1746854790c0b65f69b2dac13500927d4efd9a5b833a8c3d760bc6580a",
+            "x": "d524ca56b8cd0e29c1c3c8847573a25dcf5d0edb3d68cbb07a506b7b9a56e491",
+            "u": "af18fb48223483937994ae705ad60921f7c1ac2fa91ab126d80c0905fa20df4d"
+          },
+          "sha256": "0d4f1616cfe4447fcfde2263b44266a11bac1ff01a94a9c7bc88da43a6e1a3d2",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 6.4668636733933305e-06,
+          "dual_residual": 0.00014620936874490398,
+          "mesh": [
+            116,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 0,
+          "work_J": 406.71280295020404,
+          "torque2": 8252.51503415835,
+          "events": {
+            "first_top": [
+              2.8838298419852273,
+              2.9838298419852274
+            ]
+          },
+          "durations_s": [
+            2.883985763852482,
+            0.1
+          ],
+          "continuation": false,
+          "polish": true,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "b0a7a20691e1f82e0aa9cbd99cb42e0d3ca0d81445e3406494d5ee946a88482e",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "single_work_derived/prepare",
+          "reps": 1,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "single_work/work",
+          "parent_control_sha256": "2618ab96f9c2f4bed357aafb11500f05ce5c133e65628cd5b1d7eae9944a6bda",
+          "guess_sha256": {
+            "durations": "9da310473822f2cd9346c8f368d466fdd9331ebac5b8905b0381568251b99e99",
+            "t": "8c9a2838c6da68efd089d1c5bc0fe0493f638ab65e79972664d09d3b3fa499f1",
+            "x": "c02eef92412cd7e1e53987037d6b394ba2c7c2a2992f40a36af9d06b85ce8088",
+            "u": "c87b093c246fa1f8aba900fc06e5cef36bdf4f4c778e0991afbd405c6aaea050"
+          },
+          "sha256": "882c8a2fa26dbf4afc0ed68737d493d96688f59cc0f4ffd26753c048c8f3cb0d",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 0.00010358005410981974,
+          "dual_residual": 0.0009688826805482379,
+          "mesh": [
+            58,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 0,
+          "work_J": 410.21425140175063,
+          "torque2": 8462.486834224848,
+          "durations_s": [
+            2.796335560848112,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "b69cd19055886f6bdf8a0049a5360b5b04a71c3634cf17a7a4072281423237c2",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "ten_matched_torque/matched",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_seed_torque/torque",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "9d9b0fc68a43969f944cb8bcab12a23ee3185a91293dbcecf35b14ca6defaf6b",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "reconstructed",
+          "iterations": 0,
+          "budget": 0,
+          "primal_residual": null,
+          "dual_residual": null,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3683.934178625601,
+          "torque2": 169592.1115853011,
+          "events": {
+            "first_top": [
+              1.6287846182233672,
+              1.7287846182233673
+            ],
+            "bottom": [
+              3.4047837599227524,
+              3.4047837599227524
+            ],
+            "second_top": [
+              4.605180584119804,
+              4.7051805841198036
+            ],
+            "bottom_2": [
+              5.519375459200444,
+              5.519375459200444
+            ],
+            "third_top": [
+              6.559662455320687,
+              6.659662455320687
+            ],
+            "bottom_3": [
+              7.502026910027743,
+              7.502026910027743
+            ],
+            "top_4": [
+              8.516041008262446,
+              8.616041008262446
+            ],
+            "bottom_4": [
+              9.460831824862003,
+              9.460831824862003
+            ],
+            "top_5": [
+              10.537979543912114,
+              10.637979543912113
+            ],
+            "bottom_5": [
+              11.475154461406799,
+              11.475154461406799
+            ],
+            "top_6": [
+              12.589090408679242,
+              12.689090408679242
+            ],
+            "bottom_6": [
+              13.522171305042512,
+              13.522171305042512
+            ],
+            "top_7": [
+              14.649921586904318,
+              14.749921586904318
+            ],
+            "bottom_7": [
+              15.583866330244621,
+              15.583866330244621
+            ],
+            "top_8": [
+              16.71824566256699,
+              16.81824566256699
+            ],
+            "bottom_8": [
+              17.661559171295416,
+              17.661559171295416
+            ],
+            "top_9": [
+              18.829590772155836,
+              18.929590772155837
+            ],
+            "bottom_9": [
+              19.797624890907827,
+              19.797624890907827
+            ],
+            "top_10": [
+              21.008511324291106,
+              21.108511324291108
+            ]
+          },
+          "durations_s": [
+            1.632999543155449,
+            0.1,
+            1.8212983380886,
+            1.0537016315112844,
+            0.1,
+            0.8727746458464704,
+            0.981563614825775,
+            0.1,
+            0.9037044898261164,
+            0.9526452657424811,
+            0.1,
+            0.9270514775763908,
+            0.9949085586505242,
+            0.1,
+            0.9318765581352911,
+            1.0192311932007152,
+            0.1,
+            0.9313846788463185,
+            1.0294454043565806,
+            0.1,
+            0.9353997927069344,
+            1.032953883339088,
+            0.1,
+            0.9515824759267212,
+            1.067385151351479,
+            0.1,
+            0.9715417208486933,
+            1.0991731155089928,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "542b5a835ff7c26b77b52fb86d692576b8a3e92760b9aaf867827ae03fed3b4e",
+          "outcome": "reconstructed"
+        },
+        {
+          "stage": "ten_matched_work/matched",
+          "reps": 10,
+          "mode": "work",
+          "origin": "free",
+          "parent": "ten_seed_work/work",
+          "parent_control_sha256": "d5bd9b6fcda85cc6cd2761c71503894a571b9d33f852d4fa6f0415f7eed4f5ea",
+          "guess_sha256": {
+            "durations": "5606d2e80393780ef28aec9e059730e7b07a8ce2facd1c35ba53c4b6af8a2016",
+            "t": "02d5a9878997ceef393b1691a2218167c4ba55c1ba8a78f095389c39e0d7321e",
+            "x": "8d68dc860cc9ee9f640b942df407e8c2995b840380346e2a74777255ae627fee",
+            "u": "3d05ef2efd960a3df40e9d214e4345bfd939fde05ebcc07a2a2cbfd879542bb3"
+          },
+          "sha256": "d5bd9b6fcda85cc6cd2761c71503894a571b9d33f852d4fa6f0415f7eed4f5ea",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "reconstructed",
+          "iterations": 0,
+          "budget": 0,
+          "primal_residual": null,
+          "dual_residual": null,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3092.8489907525236,
+          "torque2": 347131.8125256896,
+          "events": {
+            "first_top": [
+              1.783100868672635,
+              1.8831008686726352
+            ],
+            "bottom": [
+              3.5164923063081988,
+              3.5164923063081988
+            ],
+            "second_top": [
+              4.582054742294714,
+              4.682054742294714
+            ],
+            "bottom_2": [
+              5.559835250792375,
+              5.559835250792375
+            ],
+            "third_top": [
+              6.578418548415086,
+              6.6784185484150855
+            ],
+            "bottom_3": [
+              7.617520511215022,
+              7.617520511215022
+            ],
+            "top_4": [
+              8.645427025619185,
+              8.745427025619184
+            ],
+            "bottom_4": [
+              9.681111531100857,
+              9.681111531100857
+            ],
+            "top_5": [
+              10.763751726686163,
+              10.863751726686163
+            ],
+            "bottom_5": [
+              11.778505514310107,
+              11.778505514310107
+            ],
+            "top_6": [
+              12.890972954509506,
+              12.990972954509505
+            ],
+            "bottom_6": [
+              13.892147443670357,
+              13.892147443670357
+            ],
+            "top_7": [
+              15.012744839682437,
+              15.112744839682437
+            ],
+            "bottom_7": [
+              16.002954276084722,
+              16.002954276084722
+            ],
+            "top_8": [
+              17.123941625203287,
+              17.223941625203288
+            ],
+            "bottom_8": [
+              18.099981051194828,
+              18.099981051194828
+            ],
+            "top_9": [
+              19.2338402228589,
+              19.3338402228589
+            ],
+            "bottom_9": [
+              20.178204357533758,
+              20.178204357533758
+            ],
+            "top_10": [
+              21.376287465559237,
+              21.47628746555924
+            ]
+          },
+          "durations_s": [
+            1.7875651790921943,
+            0.1,
+            1.669498723708916,
+            1.0278587688138918,
+            0.1,
+            0.8915097741322416,
+            1.0045477257670072,
+            0.1,
+            0.9528515285879224,
+            1.013911844310067,
+            0.1,
+            0.9629194517353578,
+            1.0552482507565257,
+            0.1,
+            0.9496595765701942,
+            1.077480893775586,
+            0.1,
+            0.9385951210624707,
+            1.0831372015501544,
+            0.1,
+            0.9301009370476017,
+            1.081068563196008,
+            0.1,
+            0.9211276656764618,
+            1.0887583595236738,
+            0.1,
+            0.9004909160793749,
+            1.1430273805269717,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "76b40e93588a5686735665750937074c548ba820b785a3fc3f143d00bce9b696",
+          "outcome": "reconstructed"
+        },
+        {
+          "stage": "ten_prepare/feasible",
+          "reps": 10,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": "double_torque/prepare",
+          "parent_control_sha256": "58621a66bc5ac34cc260d8cb9a01a7cbae5fd26b323fd3b5163b47b4cf801cb7",
+          "guess_sha256": {
+            "durations": "4bf23c197c2fde22396fc17a5c9b1c1aedc4a4d1e1953cc9bce1c75693506d76",
+            "t": "13423ce2db50a3b7b09e165b13d914afe2b2e5f27bc5af62336083a5447c185f",
+            "x": "3fda4eff99dfb7c85d70807430073a7f63f12fc87739f323ae5410ee89d92d03",
+            "u": "b94d20f0c70156b08e91bc7e26f394e2defb5f6692eaa9d2faef4cd02d536a97"
+          },
+          "sha256": "42a0b2e39c8d0a5a557613da6cda6d1439df21c5729edba9637496266ceecc50",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": false,
+          "mesh_ok": false,
+          "planned_ok": true,
+          "reason": "actual mesh too wide",
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 520,
+          "budget": 520,
+          "primal_residual": 0.002199510986202302,
+          "dual_residual": 23.976110367875663,
+          "mesh": [
+            23,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": null,
+          "torque2": null,
+          "durations_s": [
+            1.4029251025549878,
+            0.1,
+            1.547135568188745,
+            0.9381193753953212,
+            0.1,
+            0.9386105893594076,
+            0.8839639752054178,
+            0.1,
+            0.9379390534987379,
+            0.9178794740941304,
+            0.1,
+            0.9346772465954749,
+            0.9293898726352359,
+            0.1,
+            0.9320232085026536,
+            0.9312140983901646,
+            0.1,
+            0.931066696023161,
+            0.9327272326203214,
+            0.1,
+            0.9308676111886734,
+            0.9322930236443715,
+            0.1,
+            0.9300578140193918,
+            0.9285392270201733,
+            0.1,
+            0.9799267046191958,
+            1.0908544596109686,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "9ce18eb4d044c638276531bf5010bb7de3435e88467617c3ad90020689941918",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "ten_prepare/feasible_remesh",
+          "reps": 10,
+          "mode": "feasible",
+          "origin": "free",
+          "parent": "ten_prepare/feasible",
+          "parent_control_sha256": "42a0b2e39c8d0a5a557613da6cda6d1439df21c5729edba9637496266ceecc50",
+          "guess_sha256": {
+            "durations": "62aee21653274a2120abbc0a22bb5fde671b3399204d7ae959bde3b759fd3535",
+            "t": "756b6ab57ac692b4be2272a9d99e04d1f3058e9bd78f61a1d47f0e0b7074f3b4",
+            "x": "6b7de0a7e173f0a631210dfbc544b7f5573326949a5a6884cd18c6337171d35e",
+            "u": "f32bfbf554e66e55263f253e94aaeaf5daff49bb515cbf8aac2e5110e2fa9b51"
+          },
+          "sha256": "5b30cd2a87738cc5d4ec6cf197c7d0d9e11e6ca5686901d4371f7a9258fa39e3",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 130,
+          "budget": 130,
+          "primal_residual": 1.0236501080562732e-05,
+          "dual_residual": 0.12112415601916492,
+          "mesh": [
+            35,
+            5,
+            38,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5,
+            20,
+            24,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3706.312498525008,
+          "torque2": 257660.15981980553,
+          "events": {
+            "first_top": [
+              1.6959042632694348,
+              1.7959042632694349
+            ],
+            "bottom": [
+              3.6228880936030565,
+              3.6228880936030565
+            ],
+            "second_top": [
+              4.670926775809597,
+              4.770926775809596
+            ],
+            "bottom_2": [
+              5.7507078183352505,
+              5.7507078183352505
+            ],
+            "third_top": [
+              6.831520043905997,
+              6.931520043905997
+            ],
+            "bottom_3": [
+              7.9072082426877,
+              7.9072082426877
+            ],
+            "top_4": [
+              8.930780551434559,
+              9.030780551434558
+            ],
+            "bottom_4": [
+              9.998366236703294,
+              9.998366236703294
+            ],
+            "top_5": [
+              11.028788098175726,
+              11.128788098175725
+            ],
+            "bottom_5": [
+              12.09154270712501,
+              12.09154270712501
+            ],
+            "top_6": [
+              13.13047057522825,
+              13.23047057522825
+            ],
+            "bottom_6": [
+              14.190511313623885,
+              14.190511313623885
+            ],
+            "top_7": [
+              15.233611116970446,
+              15.333611116970445
+            ],
+            "bottom_7": [
+              16.295941334253914,
+              16.295941334253914
+            ],
+            "top_8": [
+              17.340379519378967,
+              17.44037951937897
+            ],
+            "bottom_8": [
+              18.417029220458062,
+              18.417029220458062
+            ],
+            "top_9": [
+              19.48557254269743,
+              19.58557254269743
+            ],
+            "bottom_9": [
+              20.61182219525011,
+              20.61182219525011
+            ],
+            "top_10": [
+              21.793458093809775,
+              21.893458093809777
+            ]
+          },
+          "durations_s": [
+            1.7250265152994146,
+            0.1,
+            1.8052625668764768,
+            1.0488167788661218,
+            0.1,
+            0.980105221332719,
+            1.0941743192347062,
+            0.1,
+            0.9615740551242916,
+            1.034717081792521,
+            0.1,
+            0.9567649640523356,
+            1.040148257801525,
+            0.1,
+            0.9531925870655867,
+            1.0479896494789969,
+            0.1,
+            0.9510454770572551,
+            1.0518093665381445,
+            0.1,
+            0.953976112626912,
+            1.0537954102434992,
+            0.1,
+            0.9674273661345025,
+            1.099312009533912,
+            0.1,
+            0.9945857039715842,
+            1.1824936876098031,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "5d726d4f99580692e75a203fe26d9450d7a50af7cc357ee4c949da1115ed8912",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "ten_seed_torque/torque",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_prepare/feasible_remesh",
+          "parent_control_sha256": "5b30cd2a87738cc5d4ec6cf197c7d0d9e11e6ca5686901d4371f7a9258fa39e3",
+          "guess_sha256": {
+            "durations": "8e9b4550a9cafb328b42832a526b2310e11ae6e2605d51650f48e9dbee54d4b8",
+            "t": "ab399fcda02357b8d36d72a61876bb7b54ca7c917828b9dc0959ff2197ff92b2",
+            "x": "17456ccf6be408ee7460c460616c9f6b668413f9ab82b60c46cd5ec9972baa38",
+            "u": "6cdea07f67d3ecc988326545f4af26616c5b5095219d0c2fa034489a845751a5"
+          },
+          "sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": true,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 4.5695824867963974e-05,
+          "dual_residual": 0.11367244874220778,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3683.934178625601,
+          "torque2": 169592.1115853011,
+          "events": {
+            "first_top": [
+              1.6287846182233672,
+              1.7287846182233673
+            ],
+            "bottom": [
+              3.4047837599227524,
+              3.4047837599227524
+            ],
+            "second_top": [
+              4.605180584119804,
+              4.7051805841198036
+            ],
+            "bottom_2": [
+              5.519375459200444,
+              5.519375459200444
+            ],
+            "third_top": [
+              6.559662455320687,
+              6.659662455320687
+            ],
+            "bottom_3": [
+              7.502026910027743,
+              7.502026910027743
+            ],
+            "top_4": [
+              8.516041008262446,
+              8.616041008262446
+            ],
+            "bottom_4": [
+              9.460831824862003,
+              9.460831824862003
+            ],
+            "top_5": [
+              10.537979543912114,
+              10.637979543912113
+            ],
+            "bottom_5": [
+              11.475154461406799,
+              11.475154461406799
+            ],
+            "top_6": [
+              12.589090408679242,
+              12.689090408679242
+            ],
+            "bottom_6": [
+              13.522171305042512,
+              13.522171305042512
+            ],
+            "top_7": [
+              14.649921586904318,
+              14.749921586904318
+            ],
+            "bottom_7": [
+              15.583866330244621,
+              15.583866330244621
+            ],
+            "top_8": [
+              16.71824566256699,
+              16.81824566256699
+            ],
+            "bottom_8": [
+              17.661559171295416,
+              17.661559171295416
+            ],
+            "top_9": [
+              18.829590772155836,
+              18.929590772155837
+            ],
+            "bottom_9": [
+              19.797624890907827,
+              19.797624890907827
+            ],
+            "top_10": [
+              21.008511324291106,
+              21.108511324291108
+            ]
+          },
+          "durations_s": [
+            1.632999543155449,
+            0.1,
+            1.8212983380886,
+            1.0537016315112844,
+            0.1,
+            0.8727746458464704,
+            0.981563614825775,
+            0.1,
+            0.9037044898261164,
+            0.9526452657424811,
+            0.1,
+            0.9270514775763908,
+            0.9949085586505242,
+            0.1,
+            0.9318765581352911,
+            1.0192311932007152,
+            0.1,
+            0.9313846788463185,
+            1.0294454043565806,
+            0.1,
+            0.9353997927069344,
+            1.032953883339088,
+            0.1,
+            0.9515824759267212,
+            1.067385151351479,
+            0.1,
+            0.9715417208486933,
+            1.0991731155089928,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "f35e80260a604cfa73031538939ec4b2cd37ed0710e05bde6447a33293cef275",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "ten_seed_work/work",
+          "reps": 10,
+          "mode": "work",
+          "origin": "free",
+          "parent": "ten_seed_torque/torque",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "9d9b0fc68a43969f944cb8bcab12a23ee3185a91293dbcecf35b14ca6defaf6b",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "d5bd9b6fcda85cc6cd2761c71503894a571b9d33f852d4fa6f0415f7eed4f5ea",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": true,
+          "nominal_seed": false,
+          "eligible": false,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "preparation only",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 0.0004441944476001325,
+          "dual_residual": 0.061398726539380166,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3092.8489907525163,
+          "torque2": 347131.8125256903,
+          "events": {
+            "first_top": [
+              1.7831008686726364,
+              1.8831008686726365
+            ],
+            "bottom": [
+              3.5164923063083253,
+              3.5164923063083253
+            ],
+            "second_top": [
+              4.582054742294701,
+              4.6820547422947
+            ],
+            "bottom_2": [
+              5.559835250785415,
+              5.559835250785415
+            ],
+            "third_top": [
+              6.578418548415102,
+              6.6784185484151015
+            ],
+            "bottom_3": [
+              7.617520511221727,
+              7.617520511221727
+            ],
+            "top_4": [
+              8.645427025619194,
+              8.745427025619193
+            ],
+            "bottom_4": [
+              9.681111531107213,
+              9.681111531107213
+            ],
+            "top_5": [
+              10.763751726686166,
+              10.863751726686166
+            ],
+            "bottom_5": [
+              11.778505514313805,
+              11.778505514313805
+            ],
+            "top_6": [
+              12.890972954509502,
+              12.990972954509502
+            ],
+            "bottom_6": [
+              13.892147443673343,
+              13.892147443673343
+            ],
+            "top_7": [
+              15.012744839682442,
+              15.112744839682442
+            ],
+            "bottom_7": [
+              16.002954276085436,
+              16.002954276085436
+            ],
+            "top_8": [
+              17.123941625203287,
+              17.223941625203288
+            ],
+            "bottom_8": [
+              18.099981051199418,
+              18.099981051199418
+            ],
+            "top_9": [
+              19.233840222858912,
+              19.333840222858914
+            ],
+            "bottom_9": [
+              20.17820435753189,
+              20.17820435753189
+            ],
+            "top_10": [
+              21.37628746555927,
+              21.47628746555927
+            ]
+          },
+          "durations_s": [
+            1.7875651790921943,
+            0.1,
+            1.669498723708916,
+            1.0278587688138918,
+            0.1,
+            0.8915097741322416,
+            1.0045477257670072,
+            0.1,
+            0.9528515285879224,
+            1.013911844310067,
+            0.1,
+            0.9629194517353578,
+            1.0552482507565257,
+            0.1,
+            0.9496595765701942,
+            1.077480893775586,
+            0.1,
+            0.9385951210624707,
+            1.0831372015501544,
+            0.1,
+            0.9301009370476017,
+            1.081068563196008,
+            0.1,
+            0.9211276656764618,
+            1.0887583595236738,
+            0.1,
+            0.9004909160793749,
+            1.1430273805269717,
+            0.1
+          ],
+          "continuation": false,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "af4df586d1dfd66155cabd0588f98945a28037b372cf5048f08678da56c16199",
+          "outcome": "preparation"
+        },
+        {
+          "stage": "ten_torque_torque_free/tier_0",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_matched_torque/matched",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "76313dcc16314cfe4dbc7cba210da07d0b32b0c25bdcc071abbcc59d3a42fbd7",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "ecda60111749cd5a44cf72a5eb76fcc66e12aa42e5005a410d17fc0f514f60b9",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 1.5307850453893934e-06,
+          "dual_residual": 0.0003097771914436588,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3759.49710227183,
+          "torque2": 135795.04510576173,
+          "events": {
+            "first_top": [
+              1.673527333155027,
+              1.7735273331550272
+            ],
+            "bottom": [
+              3.520113913917812,
+              3.520113913917812
+            ],
+            "second_top": [
+              4.649275762618084,
+              4.749275762618083
+            ],
+            "bottom_2": [
+              5.518216080579216,
+              5.518216080579216
+            ],
+            "third_top": [
+              6.39126887177777,
+              6.49126887177777
+            ],
+            "bottom_3": [
+              7.261144296803866,
+              7.261144296803866
+            ],
+            "top_4": [
+              8.246014364793457,
+              8.346014364793456
+            ],
+            "bottom_4": [
+              9.09745300466333,
+              9.09745300466333
+            ],
+            "top_5": [
+              10.210071009884462,
+              10.310071009884462
+            ],
+            "bottom_5": [
+              11.056514798420675,
+              11.056514798420675
+            ],
+            "top_6": [
+              12.20880962303943,
+              12.30880962303943
+            ],
+            "bottom_6": [
+              13.053825661158635,
+              13.053825661158635
+            ],
+            "top_7": [
+              14.211721877238752,
+              14.311721877238751
+            ],
+            "bottom_7": [
+              15.05741259342737,
+              15.05741259342737
+            ],
+            "top_8": [
+              16.21247079699923,
+              16.312470796999232
+            ],
+            "bottom_8": [
+              17.060171526389574,
+              17.060171526389574
+            ],
+            "top_9": [
+              18.23322263775522,
+              18.33322263775522
+            ],
+            "bottom_9": [
+              19.085733832466637,
+              19.085733832466637
+            ],
+            "top_10": [
+              20.279759209886173,
+              20.379759209886174
+            ]
+          },
+          "durations_s": [
+            1.6768875584141107,
+            0.1,
+            1.812049750101898,
+            1.0629502448611658,
+            0.1,
+            0.779280746341899,
+            0.8623908885331956,
+            0.1,
+            0.8330660333747681,
+            0.9216578896428474,
+            0.1,
+            0.8569322062188529,
+            1.0071885201910835,
+            0.1,
+            0.8674394501009198,
+            1.031309132113761,
+            0.1,
+            0.8658573569414293,
+            1.0370554423776293,
+            0.1,
+            0.867413124172541,
+            1.0333300573315163,
+            0.1,
+            0.8856173960114466,
+            1.0351256314011164,
+            0.1,
+            0.945704896744354,
+            1.000667698571264,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "59b35471cbd11797764399d929de0fcb3c8ff4299e03ba2c551b1fa8ac61da31",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_torque_free/tier_1",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_torque_torque_free/tier_0",
+          "parent_control_sha256": "ecda60111749cd5a44cf72a5eb76fcc66e12aa42e5005a410d17fc0f514f60b9",
+          "guess_sha256": {
+            "durations": "82249f83872b00761f21e996331f51b794d49a641a49cf40ff76e97f4c25fbf1",
+            "t": "b29fc84f8ae254bd0e2dc727183a1eb8ce579f8ff4dddf89af2decf657e1ab09",
+            "x": "290798e0a6d6db2296bcd5744e2820cd7c40793852d27b057ef417a19dd25538",
+            "u": "2b7a8d8c024b76361ede6d81709292526226d3b94f23b45ca409d02c5a232915"
+          },
+          "sha256": "41b9fc23e5e794cc595f35389cda734d34255ca7bdeba53675dc298f233fad75",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 3.133779484798538e-06,
+          "dual_residual": 0.014879026221441868,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3764.725501743383,
+          "torque2": 133954.5902974183,
+          "events": {
+            "first_top": [
+              1.7244982993063367,
+              1.8244982993063368
+            ],
+            "bottom": [
+              3.565488452471771,
+              3.565488452471771
+            ],
+            "second_top": [
+              4.699682003080874,
+              4.799682003080874
+            ],
+            "bottom_2": [
+              5.573662126378667,
+              5.573662126378667
+            ],
+            "third_top": [
+              6.433585982256104,
+              6.5335859822561035
+            ],
+            "bottom_3": [
+              7.295121114532031,
+              7.295121114532031
+            ],
+            "top_4": [
+              8.296488523868618,
+              8.396488523868618
+            ],
+            "bottom_4": [
+              9.14248931647049,
+              9.14248931647049
+            ],
+            "top_5": [
+              10.263390951065631,
+              10.36339095106563
+            ],
+            "bottom_5": [
+              11.10331982487368,
+              11.10331982487368
+            ],
+            "top_6": [
+              12.26046130223038,
+              12.36046130223038
+            ],
+            "bottom_6": [
+              13.099739056661416,
+              13.099739056661416
+            ],
+            "top_7": [
+              14.25807216529198,
+              14.35807216529198
+            ],
+            "bottom_7": [
+              15.098155077957301,
+              15.098155077957301
+            ],
+            "top_8": [
+              16.253042121712305,
+              16.353042121712306
+            ],
+            "bottom_8": [
+              17.096051842880744,
+              17.096051842880744
+            ],
+            "top_9": [
+              18.26093459444189,
+              18.36093459444189
+            ],
+            "bottom_9": [
+              19.105903777574817,
+              19.105903777574817
+            ],
+            "top_10": [
+              20.303068624862046,
+              20.403068624862048
+            ]
+          },
+          "durations_s": [
+            1.7273393847390202,
+            0.1,
+            1.8107981928123413,
+            1.0642018067825012,
+            0.1,
+            0.779516324217201,
+            0.8539910052101989,
+            0.1,
+            0.8193277265077966,
+            0.9435815446006779,
+            0.1,
+            0.8327659048953168,
+            1.0342112171858837,
+            0.1,
+            0.8445120564906986,
+            1.0525752633651007,
+            0.1,
+            0.84234957674964,
+            1.0552640955013364,
+            0.1,
+            0.8434324125815724,
+            1.0515390169781333,
+            0.1,
+            0.8590876931681546,
+            1.0487971294350633,
+            0.1,
+            0.9367497404752833,
+            1.005212459409812,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "8da08bb02f585381df2b9e1769a4fe63623590983a541a9b0c4a570b75326639",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_torque_free/tier_2",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_torque_torque_free/tier_1",
+          "parent_control_sha256": "41b9fc23e5e794cc595f35389cda734d34255ca7bdeba53675dc298f233fad75",
+          "guess_sha256": {
+            "durations": "7053f7eb7516cbf24eea6113db04dfcfdc5e979e439fa14165fd7c74cbdee38c",
+            "t": "df24f589793efd1a976315abaed3ccef98726eef65b02cb868d3b47eda9ca201",
+            "x": "3db29ae3f90352d9dc6ccd209f21d01ddb61135b056b28b0533699f88fbddea7",
+            "u": "2d916753d70ea1664120fece5aeced9ece0bc85edaf82a1d507f7e957c55b6bd"
+          },
+          "sha256": "de2878022882631994956526bf0676432bd4411d13dd2f7c8395c02c13f75305",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 2.13429583428848e-06,
+          "dual_residual": 0.1170920586214039,
+          "mesh": [
+            86,
+            10,
+            88,
+            52,
+            10,
+            50,
+            54,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            54,
+            10,
+            50,
+            58,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 3758.752865395461,
+          "torque2": 132409.40888882687,
+          "events": {
+            "first_top": [
+              1.7532143295950675,
+              1.8532143295950676
+            ],
+            "bottom": [
+              3.5972367828407923,
+              3.5972367828407923
+            ],
+            "second_top": [
+              4.728208523626497,
+              4.828208523626497
+            ],
+            "bottom_2": [
+              5.591218845741988,
+              5.591218845741988
+            ],
+            "third_top": [
+              6.456073017857998,
+              6.556073017857997
+            ],
+            "bottom_3": [
+              7.314065568460187,
+              7.314065568460187
+            ],
+            "top_4": [
+              8.320887108096322,
+              8.420887108096322
+            ],
+            "bottom_4": [
+              9.161694586006059,
+              9.161694586006059
+            ],
+            "top_5": [
+              10.289650630751794,
+              10.389650630751794
+            ],
+            "bottom_5": [
+              11.124584676472432,
+              11.124584676472432
+            ],
+            "top_6": [
+              12.285769652330346,
+              12.385769652330346
+            ],
+            "bottom_6": [
+              13.120283743162583,
+              13.120283743162583
+            ],
+            "top_7": [
+              14.281524826896415,
+              14.381524826896415
+            ],
+            "bottom_7": [
+              15.116319311860405,
+              15.116319311860405
+            ],
+            "top_8": [
+              16.27450803093504,
+              16.37450803093504
+            ],
+            "bottom_8": [
+              17.111943870883493,
+              17.111943870883493
+            ],
+            "top_9": [
+              18.277285138592276,
+              18.377285138592278
+            ],
+            "bottom_9": [
+              19.11366896415021,
+              19.11366896415021
+            ],
+            "top_10": [
+              20.31339036062372,
+              20.413390360623723
+            ]
+          },
+          "durations_s": [
+            1.754049195622304,
+            0.1,
+            1.8109317796355144,
+            1.0640682171174125,
+            0.1,
+            0.77596696921137,
+            0.8517564674865972,
+            0.1,
+            0.8091482379162419,
+            0.9556741054216851,
+            0.1,
+            0.8229754248517044,
+            1.045817921535144,
+            0.1,
+            0.8360382987492812,
+            1.0600878641411218,
+            0.1,
+            0.8340561993758876,
+            1.0617005504444326,
+            0.1,
+            0.8352782039563156,
+            1.05770910680719,
+            0.1,
+            0.8494186679768823,
+            1.0533520036025108,
+            0.1,
+            0.9307619322172774,
+            1.0052849106821802,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "4060823f86c05f77cb05e899846b072ccd92dc76397508603a6f5aa56986e119",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_torque_minimum/tier_0",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_matched_torque/matched",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "76313dcc16314cfe4dbc7cba210da07d0b32b0c25bdcc071abbcc59d3a42fbd7",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "c5725a4bfdb212f02ecb8ff2a86afb12e2ceb68be893e0b3ded7df0f1d96e02a",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": false,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 7.599305125971512e-05,
+          "dual_residual": 91.92576268616868,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3720.882353315698,
+          "torque2": 133360.5212944408,
+          "events": {
+            "first_top": [
+              2.1474275311218096,
+              2.2474275311218097
+            ],
+            "bottom": [
+              4.0027714225304845,
+              4.0027714225304845
+            ],
+            "second_top": [
+              5.122123750064343,
+              5.222123750064343
+            ],
+            "bottom_2": [
+              6.044581356645982,
+              6.044581356645982
+            ],
+            "third_top": [
+              6.860575595642945,
+              6.960575595642944
+            ],
+            "bottom_3": [
+              7.976686727509873,
+              7.976686727509873
+            ],
+            "top_4": [
+              8.764463087946796,
+              8.864463087946795
+            ],
+            "bottom_4": [
+              9.94083629084766,
+              9.94083629084766
+            ],
+            "top_5": [
+              10.739639885666783,
+              10.839639885666783
+            ],
+            "bottom_5": [
+              11.595449195191403,
+              11.595449195191403
+            ],
+            "top_6": [
+              12.741770484377506,
+              12.841770484377506
+            ],
+            "bottom_6": [
+              13.590508691074003,
+              13.590508691074003
+            ],
+            "top_7": [
+              14.747405251846988,
+              14.847405251846988
+            ],
+            "bottom_7": [
+              15.581092322396696,
+              15.581092322396696
+            ],
+            "top_8": [
+              16.769276488450206,
+              16.869276488450208
+            ],
+            "bottom_8": [
+              17.95770052103622,
+              17.95770052103622
+            ],
+            "top_9": [
+              18.78276264723435,
+              18.88276264723435
+            ],
+            "bottom_9": [
+              19.635617345811465,
+              19.635617345811465
+            ],
+            "top_10": [
+              21.075934957668665,
+              21.175934957668666
+            ]
+          },
+          "durations_s": [
+            2.1499990389806363,
+            0.1,
+            1.7679051823790963,
+            1.1070946527668917,
+            0.1,
+            0.835308999115834,
+            0.8025113325872242,
+            0.1,
+            1.0155705850265673,
+            0.7882666535990567,
+            0.1,
+            1.0761629280077187,
+            0.7991218132897212,
+            0.1,
+            0.7868197825542056,
+            1.11537119297007,
+            0.1,
+            0.7915835769795129,
+            1.1140528542217965,
+            0.1,
+            0.8078407213552597,
+            1.114037025895779,
+            0.1,
+            1.0888596542119033,
+            0.8245866987057553,
+            0.1,
+            1.2065540160943442,
+            0.9864297440955269,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "9fa38bc97e5b583aedeeab9547392bac1b1c9fc720bc782074489d52572481b6",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_torque_minimum/tier_1",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_matched_torque/matched",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "76313dcc16314cfe4dbc7cba210da07d0b32b0c25bdcc071abbcc59d3a42fbd7",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "6a6668cce7eb6bad78df24a7de3117a889b7e5bc7085d9b14f40066f625e2a5a",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": false,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 3.1447876289059096e-05,
+          "dual_residual": 0.010501333815414286,
+          "mesh": [
+            43,
+            5,
+            44,
+            26,
+            5,
+            25,
+            27,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            25,
+            29,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3725.2036868076675,
+          "torque2": 133266.44845363515,
+          "events": {
+            "first_top": [
+              2.147429156472829,
+              2.2474291564728293
+            ],
+            "bottom": [
+              4.00365245699716,
+              4.00365245699716
+            ],
+            "second_top": [
+              5.1221207197448235,
+              5.222120719744823
+            ],
+            "bottom_2": [
+              6.044073093592459,
+              6.044073093592459
+            ],
+            "third_top": [
+              6.859737014821184,
+              6.959737014821184
+            ],
+            "bottom_3": [
+              7.976287325579206,
+              7.976287325579206
+            ],
+            "top_4": [
+              8.76170464068179,
+              8.86170464068179
+            ],
+            "bottom_4": [
+              9.93894026997863,
+              9.93894026997863
+            ],
+            "top_5": [
+              10.733124600872594,
+              10.833124600872594
+            ],
+            "bottom_5": [
+              11.588790237747267,
+              11.588790237747267
+            ],
+            "top_6": [
+              12.737069783437502,
+              12.837069783437501
+            ],
+            "bottom_6": [
+              13.588671152941304,
+              13.588671152941304
+            ],
+            "top_7": [
+              14.741244229494177,
+              14.841244229494176
+            ],
+            "bottom_7": [
+              15.574243808417648,
+              15.574243808417648
+            ],
+            "top_8": [
+              16.759749146136595,
+              16.859749146136597
+            ],
+            "bottom_8": [
+              17.947485639831154,
+              17.947485639831154
+            ],
+            "top_9": [
+              18.763169819987358,
+              18.86316981998736
+            ],
+            "bottom_9": [
+              19.61533727817445,
+              19.61533727817445
+            ],
+            "top_10": [
+              21.054901412401385,
+              21.154901412401387
+            ]
+          },
+          "durations_s": [
+            2.1499999705130723,
+            0.1,
+            1.767438315177406,
+            1.107561681806925,
+            0.1,
+            0.8352863477726119,
+            0.8016944207634982,
+            0.1,
+            1.0160844863444605,
+            0.7858347795700311,
+            0.1,
+            1.0769301533666318,
+            0.7946000213111427,
+            0.1,
+            0.7873808334740885,
+            1.116620091208566,
+            0.1,
+            0.7901758854118398,
+            1.1140002548639434,
+            0.1,
+            0.8041102880665736,
+            1.1144030331435544,
+            0.1,
+            1.0878949706915213,
+            0.8154821843202559,
+            0.1,
+            1.2058386993841705,
+            0.9857058201294397,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "4aacf81b2582fb30b1bf70537ec509a7e3bc8d1bf18341447bda2d2ab5738370",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_torque_minimum/tier_2",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_matched_torque/matched",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "76313dcc16314cfe4dbc7cba210da07d0b32b0c25bdcc071abbcc59d3a42fbd7",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "6c9292668a6a21718617c64d2a7aceecaa0850a31696e9df2fda41494b315300",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 0.007093229855382077,
+          "dual_residual": 6.368002290686515,
+          "mesh": [
+            86,
+            10,
+            88,
+            52,
+            10,
+            50,
+            54,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            54,
+            10,
+            50,
+            58,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 3663.496532836768,
+          "torque2": 149530.74068953304,
+          "events": {
+            "first_top": [
+              2.124474242238258,
+              2.224474242238258
+            ],
+            "bottom": [
+              4.041338514933822,
+              4.041338514933822
+            ],
+            "second_top": [
+              5.09950574929928,
+              5.19950574929928
+            ],
+            "bottom_2": [
+              6.051123766578903,
+              6.051123766578903
+            ],
+            "third_top": [
+              6.972854679866353,
+              7.072854679866353
+            ],
+            "bottom_3": [
+              8.009745328674093,
+              8.009745328674093
+            ],
+            "top_4": [
+              8.91604772280556,
+              9.01604772280556
+            ],
+            "bottom_4": [
+              10.000725269813609,
+              10.000725269813609
+            ],
+            "top_5": [
+              10.941391758817357,
+              11.041391758817356
+            ],
+            "bottom_5": [
+              11.832244099484996,
+              11.832244099484996
+            ],
+            "top_6": [
+              13.010109164009538,
+              13.110109164009538
+            ],
+            "bottom_6": [
+              13.906475826033214,
+              13.906475826033214
+            ],
+            "top_7": [
+              15.122105218568443,
+              15.222105218568442
+            ],
+            "bottom_7": [
+              16.026254066939792,
+              16.026254066939792
+            ],
+            "top_8": [
+              17.273992289487698,
+              17.3739922894877
+            ],
+            "bottom_8": [
+              18.470719252636297,
+              18.470719252636297
+            ],
+            "top_9": [
+              19.47262854856853,
+              19.57262854856853
+            ],
+            "bottom_9": [
+              20.77636995987334,
+              20.77636995987334
+            ],
+            "top_10": [
+              21.84553012627889,
+              21.945530126278893
+            ]
+          },
+          "durations_s": [
+            2.1253671860337446,
+            0.1,
+            1.8298836519279398,
+            1.0451122145452238,
+            0.1,
+            0.8581949356136054,
+            0.9151605633423353,
+            0.1,
+            0.9409787449966793,
+            0.9021931558793226,
+            0.1,
+            0.9900887672263048,
+            0.9352516203235852,
+            0.1,
+            0.8776924888761557,
+            1.0910620168292022,
+            0.1,
+            0.887903600422366,
+            1.1241006079123619,
+            0.1,
+            0.8980888681484255,
+            1.1537949359426458,
+            0.1,
+            1.1010311228135212,
+            0.9975936308974611,
+            0.1,
+            1.212511658693397,
+            1.0605387154443484,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "d808266bb227d6219528936b163e12127a28b0ad7b400fcee9322289ceecdbbc",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_free/tier_0",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_matched_work/matched",
+          "parent_control_sha256": "d5bd9b6fcda85cc6cd2761c71503894a571b9d33f852d4fa6f0415f7eed4f5ea",
+          "guess_sha256": {
+            "durations": "5606d2e80393780ef28aec9e059730e7b07a8ce2facd1c35ba53c4b6af8a2016",
+            "t": "02d5a9878997ceef393b1691a2218167c4ba55c1ba8a78f095389c39e0d7321e",
+            "x": "ae19dfa8182dec49912234162c02f8fc2affdae6639f376927c21c861f58f1b8",
+            "u": "3d05ef2efd960a3df40e9d214e4345bfd939fde05ebcc07a2a2cbfd879542bb3"
+          },
+          "sha256": "86ef3f176ae44976b6a47f26d893be0ed6e8b4bec011e58a84936c172a847e28",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 3.895176837076519e-06,
+          "dual_residual": 0.024686250050452163,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3693.4054868383882,
+          "torque2": 137323.26500201397,
+          "events": {
+            "first_top": [
+              1.7357476468182749,
+              1.835747646818275
+            ],
+            "bottom": [
+              3.5764932516561077,
+              3.5764932516561077
+            ],
+            "second_top": [
+              4.71288103597149,
+              4.81288103597149
+            ],
+            "bottom_2": [
+              5.5897804733542955,
+              5.5897804733542955
+            ],
+            "third_top": [
+              6.462498662426088,
+              6.562498662426088
+            ],
+            "bottom_3": [
+              7.328384857846412,
+              7.328384857846412
+            ],
+            "top_4": [
+              8.363882681029024,
+              8.463882681029023
+            ],
+            "bottom_4": [
+              9.231579653690522,
+              9.231579653690522
+            ],
+            "top_5": [
+              10.344404518914061,
+              10.44440451891406
+            ],
+            "bottom_5": [
+              11.19484399862397,
+              11.19484399862397
+            ],
+            "top_6": [
+              12.356839802677014,
+              12.456839802677013
+            ],
+            "bottom_6": [
+              13.197600857258069,
+              13.197600857258069
+            ],
+            "top_7": [
+              14.37761032460792,
+              14.47761032460792
+            ],
+            "bottom_7": [
+              15.21464030687232,
+              15.21464030687232
+            ],
+            "top_8": [
+              16.386855397071034,
+              16.486855397071036
+            ],
+            "bottom_8": [
+              17.211285489962595,
+              17.211285489962595
+            ],
+            "top_9": [
+              18.3507153348126,
+              18.450715334812603
+            ],
+            "bottom_9": [
+              19.306444365809604,
+              19.306444365809604
+            ],
+            "top_10": [
+              20.84573848579335,
+              20.945738485793353
+            ]
+          },
+          "durations_s": [
+            1.740433120617659,
+            0.1,
+            1.7508292617731824,
+            1.1241707384865007,
+            0.1,
+            0.7799509839965453,
+            0.8693926170972268,
+            0.1,
+            0.765878171253067,
+            1.0354555646330974,
+            0.1,
+            0.7741226055684147,
+            1.1064852483568235,
+            0.1,
+            0.7881380217597835,
+            1.1243513955507876,
+            0.1,
+            0.7876283501640973,
+            1.1331490345353519,
+            0.1,
+            0.7754416273042447,
+            1.133735759027025,
+            0.1,
+            0.7723047084627266,
+            1.0915318238194132,
+            0.1,
+            1.0454083633369906,
+            1.3493929638976985,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "6ff31e79f737576c049fa4adf3487fb9a0b39dcd5fa868cf2602235b685ec325",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_free/tier_1",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_torque_work_free/tier_0",
+          "parent_control_sha256": "86ef3f176ae44976b6a47f26d893be0ed6e8b4bec011e58a84936c172a847e28",
+          "guess_sha256": {
+            "durations": "6d9d328e52a6bbae2f0a06b40e177e615f631c1473b8ca7d31d856e8bd172a8d",
+            "t": "692307da0256933fdfac875d738b995a15bb8112929135cb61e186e67da53b96",
+            "x": "2c260606fb072e8f3c42e66ed2b4c6ac12ac87b0b2aef6a6b60a25d8621d966b",
+            "u": "2866593e95fb29804bc5643f7c02e65fcee068abd85f2c1405792d8cf435402b"
+          },
+          "sha256": "37eabbd0ba507760c8a3326947cf963b940aac0e2927b6b46e1d89392a8f5fa6",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 6.6077581291068554e-06,
+          "dual_residual": 0.2990102652799399,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3767.5626184849816,
+          "torque2": 133768.11887040408,
+          "events": {
+            "first_top": [
+              1.8561626403834801,
+              1.9561626403834802
+            ],
+            "bottom": [
+              3.6960569977722555,
+              3.6960569977722555
+            ],
+            "second_top": [
+              4.831042471495729,
+              4.931042471495728
+            ],
+            "bottom_2": [
+              5.699155774726633,
+              5.699155774726633
+            ],
+            "third_top": [
+              6.56748558651421,
+              6.66748558651421
+            ],
+            "bottom_3": [
+              7.429934335281889,
+              7.429934335281889
+            ],
+            "top_4": [
+              8.434325576195315,
+              8.534325576195315
+            ],
+            "bottom_4": [
+              9.287896595997701,
+              9.287896595997701
+            ],
+            "top_5": [
+              10.417467367892673,
+              10.517467367892673
+            ],
+            "bottom_5": [
+              11.265334331688248,
+              11.265334331688248
+            ],
+            "top_6": [
+              12.433966859431763,
+              12.533966859431763
+            ],
+            "bottom_6": [
+              13.280363144942159,
+              13.280363144942159
+            ],
+            "top_7": [
+              14.450656984248063,
+              14.550656984248063
+            ],
+            "bottom_7": [
+              15.305711675561895,
+              15.305711675561895
+            ],
+            "top_8": [
+              16.47454184137483,
+              16.57454184137483
+            ],
+            "bottom_8": [
+              17.33139651374257,
+              17.33139651374257
+            ],
+            "top_9": [
+              18.47366341096704,
+              18.57366341096704
+            ],
+            "bottom_9": [
+              19.343029826719114,
+              19.343029826719114
+            ],
+            "top_10": [
+              20.91308200976289,
+              21.01308200976289
+            ]
+          },
+          "durations_s": [
+            1.8587689935865461,
+            0.1,
+            1.8142631542453511,
+            1.0607368363876408,
+            0.1,
+            0.7683127124143009,
+            0.8676429866558938,
+            0.1,
+            0.7830457853030547,
+            0.9838144188406815,
+            0.1,
+            0.8395358970726268,
+            1.0436991057612384,
+            0.1,
+            0.8481260452461785,
+            1.0683802597269256,
+            0.1,
+            0.842650428866136,
+            1.0740432370346913,
+            0.1,
+            0.8549924538545088,
+            1.068867160135219,
+            0.1,
+            0.8339908316098682,
+            1.0650980684050884,
+            0.1,
+            1.1627481701108873,
+            1.1764618360294226,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "464e434344705b723551f4a98c092ce347ae51c7397edcc4698cde16668fe5b1",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_free/tier_2",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "free",
+          "parent": "ten_torque_work_free/tier_1",
+          "parent_control_sha256": "37eabbd0ba507760c8a3326947cf963b940aac0e2927b6b46e1d89392a8f5fa6",
+          "guess_sha256": {
+            "durations": "db44bf54158fc24e79f6386d9ab744da86167e33edd25b6c25e296eeb5933709",
+            "t": "ff586fba4337890fff66886b33ed3d017ec2450ea3053f53b1a18b36cf116d29",
+            "x": "3dec09b5034b41cd05da74f71ef204c056a58f575abbc9f5cc9d54b3c5df8119",
+            "u": "04d411c7392a1c6dc3566901b9c8fe1d264a9be2d9eb311cc672c1815a19cca0"
+          },
+          "sha256": "5212459224ebd2a56b101b111791f52beb7744c691441ff69ff1a631837a62df",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 7.975378206737105e-07,
+          "dual_residual": 0.042897124199188674,
+          "mesh": [
+            80,
+            10,
+            90,
+            52,
+            10,
+            44,
+            50,
+            10,
+            46,
+            48,
+            10,
+            46,
+            50,
+            10,
+            46,
+            52,
+            10,
+            46,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            54,
+            10,
+            48,
+            54,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 3710.0211305648522,
+          "torque2": 145431.7294822267,
+          "events": {
+            "first_top": [
+              1.9992050660013136,
+              2.0992050660013137
+            ],
+            "bottom": [
+              3.8832502089357863,
+              3.8832502089357863
+            ],
+            "second_top": [
+              4.974302146783518,
+              5.074302146783517
+            ],
+            "bottom_2": [
+              5.8422030891459364,
+              5.8422030891459364
+            ],
+            "third_top": [
+              6.915143172697853,
+              7.015143172697853
+            ],
+            "bottom_3": [
+              7.8237135754285845,
+              7.8237135754285845
+            ],
+            "top_4": [
+              8.887488191071242,
+              8.987488191071241
+            ],
+            "bottom_4": [
+              9.808622069658318,
+              9.808622069658318
+            ],
+            "top_5": [
+              10.95182928493688,
+              11.051829284936879
+            ],
+            "bottom_5": [
+              11.879030260626626,
+              11.879030260626626
+            ],
+            "top_6": [
+              13.072191011879832,
+              13.172191011879832
+            ],
+            "bottom_6": [
+              13.997816796437217,
+              13.997816796437217
+            ],
+            "top_7": [
+              15.210694387354827,
+              15.310694387354827
+            ],
+            "bottom_7": [
+              16.143800692419795,
+              16.143800692419795
+            ],
+            "top_8": [
+              17.37465983694242,
+              17.474659836942422
+            ],
+            "bottom_8": [
+              18.30809941641984,
+              18.30809941641984
+            ],
+            "top_9": [
+              19.600898304217818,
+              19.70089830421782
+            ],
+            "bottom_9": [
+              20.80910455257349,
+              20.80910455257349
+            ],
+            "top_10": [
+              22.057986670404038,
+              22.15798667040404
+            ]
+          },
+          "durations_s": [
+            1.9999999283239778,
+            0.1,
+            1.7868884975032129,
+            1.0881114888606664,
+            0.1,
+            0.7816900083937207,
+            1.059210465865373,
+            0.1,
+            0.8848155635726779,
+            0.9875462267269157,
+            0.1,
+            0.9355099479436106,
+            1.0288410464499367,
+            0.1,
+            0.95533155047978,
+            1.0650156979990582,
+            0.1,
+            0.9598369264159791,
+            1.078654331791242,
+            0.1,
+            0.9812163360699226,
+            1.0827372156403658,
+            0.1,
+            0.9983466670188916,
+            1.1278759706487202,
+            0.1,
+            1.1991284069877866,
+            1.1578785530111895,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "a89e24eeff8dec644e3ce43beed417f0c8767e0d57506178500e72efea770f05",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_minimum/tier_0",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_matched_work/matched",
+          "parent_control_sha256": "d5bd9b6fcda85cc6cd2761c71503894a571b9d33f852d4fa6f0415f7eed4f5ea",
+          "guess_sha256": {
+            "durations": "5606d2e80393780ef28aec9e059730e7b07a8ce2facd1c35ba53c4b6af8a2016",
+            "t": "02d5a9878997ceef393b1691a2218167c4ba55c1ba8a78f095389c39e0d7321e",
+            "x": "ae19dfa8182dec49912234162c02f8fc2affdae6639f376927c21c861f58f1b8",
+            "u": "3d05ef2efd960a3df40e9d214e4345bfd939fde05ebcc07a2a2cbfd879542bb3"
+          },
+          "sha256": "800fca446bbd2b2807ba259be9d944cca1d5aad5a455b45c01dd6e0dada16d95",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": false,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 0.0008043150093168805,
+          "dual_residual": 3.9553927310616643,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3723.7873225474186,
+          "torque2": 133387.96810899375,
+          "events": {
+            "first_top": [
+              1.9974183937105545,
+              2.0974183937105546
+            ],
+            "bottom": [
+              3.86210258416402,
+              3.86210258416402
+            ],
+            "second_top": [
+              4.972178800929836,
+              5.072178800929835
+            ],
+            "bottom_2": [
+              5.846579137239953,
+              5.846579137239953
+            ],
+            "third_top": [
+              6.70797886545177,
+              6.807978865451769
+            ],
+            "bottom_3": [
+              7.575537579383519,
+              7.575537579383519
+            ],
+            "top_4": [
+              8.609469882552272,
+              8.709469882552272
+            ],
+            "bottom_4": [
+              9.47514829903279,
+              9.47514829903279
+            ],
+            "top_5": [
+              10.601584358028386,
+              10.701584358028386
+            ],
+            "bottom_5": [
+              11.45082493294269,
+              11.45082493294269
+            ],
+            "top_6": [
+              12.617003089540546,
+              12.717003089540546
+            ],
+            "bottom_6": [
+              13.462804740919248,
+              13.462804740919248
+            ],
+            "top_7": [
+              14.632763899684978,
+              14.732763899684977
+            ],
+            "bottom_7": [
+              15.465710911674828,
+              15.465710911674828
+            ],
+            "top_8": [
+              16.641154902570715,
+              16.741154902570717
+            ],
+            "bottom_8": [
+              17.46315218162319,
+              17.46315218162319
+            ],
+            "top_9": [
+              18.60073380437858,
+              18.700733804378583
+            ],
+            "bottom_9": [
+              19.507163510386675,
+              19.507163510386675
+            ],
+            "top_10": [
+              21.062076610476023,
+              21.162076610476024
+            ]
+          },
+          "durations_s": [
+            1.9999959337347075,
+            0.1,
+            1.8017287314967143,
+            1.0732709110198655,
+            0.1,
+            0.7778501821926641,
+            0.85738855867516,
+            0.1,
+            0.768815123115402,
+            1.0326877321887058,
+            0.1,
+            0.7824254285832106,
+            1.1097671996941239,
+            0.1,
+            0.7901181151801464,
+            1.125326371548806,
+            0.1,
+            0.7874493445377172,
+            1.1283088293317944,
+            0.1,
+            0.7853868352543057,
+            1.1229485603029372,
+            0.1,
+            0.774129956122998,
+            1.0854394240855914,
+            0.1,
+            1.1209728540771453,
+            1.2401416642212384,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "ab39accc86469528b765dbe5a82c11f7a03939e0328cf5eb42e671ca569d6960",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_minimum/tier_1",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_torque_work_minimum/tier_0",
+          "parent_control_sha256": "800fca446bbd2b2807ba259be9d944cca1d5aad5a455b45c01dd6e0dada16d95",
+          "guess_sha256": {
+            "durations": "055e74126ba41a96763a02be3f0fdf19328a5d091443fe4a5a1801319a4eb925",
+            "t": "4e2b51738fc092d7b396219b10c4aec55cc323258a933b4d6b9c6c736a1fc6db",
+            "x": "da74b038a2837e23e164ebf2029e9bff004e50b46608cc0bab606977cfec53b4",
+            "u": "6e7a0cf6c3f9025622ef4a0247036a7c504af57036750123b96ac704a9d66e57"
+          },
+          "sha256": "f3c7f29236cf364702ac6f20d19d303945fcf14d81ea449aa24b8845d723bf8b",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": false,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 500,
+          "budget": 500,
+          "primal_residual": 1.0387295024116838e-05,
+          "dual_residual": 0.13201409229176397,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 3724.4097558995045,
+          "torque2": 133416.5659029396,
+          "events": {
+            "first_top": [
+              1.997416231687097,
+              2.097416231687097
+            ],
+            "bottom": [
+              3.8484318734797265,
+              3.8484318734797265
+            ],
+            "second_top": [
+              4.97217085451348,
+              5.072170854513479
+            ],
+            "bottom_2": [
+              5.851826702828756,
+              5.851826702828756
+            ],
+            "third_top": [
+              6.703996234029109,
+              6.803996234029109
+            ],
+            "bottom_3": [
+              7.57994569752401,
+              7.57994569752401
+            ],
+            "top_4": [
+              8.579298934946456,
+              8.679298934946456
+            ],
+            "bottom_4": [
+              9.443606346457502,
+              9.443606346457502
+            ],
+            "top_5": [
+              10.569146143239854,
+              10.669146143239853
+            ],
+            "bottom_5": [
+              11.417856244765408,
+              11.417856244765408
+            ],
+            "top_6": [
+              12.583491860598201,
+              12.6834918605982
+            ],
+            "bottom_6": [
+              13.424642664698798,
+              13.424642664698798
+            ],
+            "top_7": [
+              14.601321329621856,
+              14.701321329621855
+            ],
+            "bottom_7": [
+              15.43569569191721,
+              15.43569569191721
+            ],
+            "top_8": [
+              16.613914660720344,
+              16.713914660720345
+            ],
+            "bottom_8": [
+              17.447818056942964,
+              17.447818056942964
+            ],
+            "top_9": [
+              18.60763481602524,
+              18.70763481602524
+            ],
+            "bottom_9": [
+              19.52658291383172,
+              19.52658291383172
+            ],
+            "top_10": [
+              21.058997292317,
+              21.158997292317
+            ]
+          },
+          "durations_s": [
+            1.999999838996095,
+            0.1,
+            1.819054987160047,
+            1.0559450012010858,
+            0.1,
+            0.813724903765525,
+            0.817523134017153,
+            0.1,
+            0.7764284330283552,
+            0.9989387227593587,
+            0.1,
+            0.7830075021319665,
+            1.1068672020230998,
+            0.1,
+            0.7897497944133192,
+            1.1246164931649663,
+            0.1,
+            0.7877754360055734,
+            1.1300530841954302,
+            0.1,
+            0.7836084603061365,
+            1.1289280541991245,
+            0.1,
+            0.7681287545268584,
+            1.1255445503627868,
+            0.1,
+            1.1994447729664388,
+            1.151754362531455,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "7347ef913f41b0bb11cca95303497057afe56ca70a21c6094c3ae643edf0df47",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_torque_work_minimum/tier_2",
+          "reps": 10,
+          "mode": "torque",
+          "origin": "minimum",
+          "parent": "ten_torque_work_minimum/tier_0",
+          "parent_control_sha256": "800fca446bbd2b2807ba259be9d944cca1d5aad5a455b45c01dd6e0dada16d95",
+          "guess_sha256": {
+            "durations": "055e74126ba41a96763a02be3f0fdf19328a5d091443fe4a5a1801319a4eb925",
+            "t": "4e2b51738fc092d7b396219b10c4aec55cc323258a933b4d6b9c6c736a1fc6db",
+            "x": "da74b038a2837e23e164ebf2029e9bff004e50b46608cc0bab606977cfec53b4",
+            "u": "6e7a0cf6c3f9025622ef4a0247036a7c504af57036750123b96ac704a9d66e57"
+          },
+          "sha256": "991f90a80dd5bd6a5a24271f13dc9b4b1e31f2af48e04e11d93cd292e46fed06",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "intervention_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 320,
+          "budget": 320,
+          "primal_residual": 0.014307903276376785,
+          "dual_residual": 94.7661571260503,
+          "mesh": [
+            80,
+            10,
+            90,
+            52,
+            10,
+            44,
+            50,
+            10,
+            46,
+            48,
+            10,
+            46,
+            50,
+            10,
+            46,
+            52,
+            10,
+            46,
+            52,
+            10,
+            48,
+            52,
+            10,
+            48,
+            54,
+            10,
+            48,
+            54,
+            10
+          ],
+          "spacing": 0.025,
+          "seed": 2,
+          "work_J": 3769.655759682896,
+          "torque2": 220010.0474848973,
+          "events": {
+            "first_top": [
+              1.9942923358859892,
+              2.094292335885989
+            ],
+            "bottom": [
+              3.9582490601262252,
+              3.9582490601262252
+            ],
+            "second_top": [
+              4.972139929246149,
+              5.072139929246148
+            ],
+            "bottom_2": [
+              6.05511383051301,
+              6.05511383051301
+            ],
+            "third_top": [
+              7.036908176640908,
+              7.136908176640907
+            ],
+            "bottom_3": [
+              8.050230233259406,
+              8.050230233259406
+            ],
+            "top_4": [
+              9.1001929245699,
+              9.2001929245699
+            ],
+            "bottom_4": [
+              10.100209030864152,
+              10.100209030864152
+            ],
+            "top_5": [
+              11.191621829972187,
+              11.291621829972186
+            ],
+            "bottom_5": [
+              12.198782854300628,
+              12.198782854300628
+            ],
+            "top_6": [
+              13.324281111329585,
+              13.424281111329584
+            ],
+            "bottom_6": [
+              14.334005231071691,
+              14.334005231071691
+            ],
+            "top_7": [
+              15.459699474242033,
+              15.559699474242032
+            ],
+            "bottom_7": [
+              16.47881996364833,
+              16.47881996364833
+            ],
+            "top_8": [
+              17.605262979094032,
+              17.705262979094034
+            ],
+            "bottom_8": [
+              18.641105906614783,
+              18.641105906614783
+            ],
+            "top_9": [
+              19.82118879550169,
+              19.921188795501692
+            ],
+            "bottom_9": [
+              21.071215350980665,
+              21.071215350980665
+            ],
+            "top_10": [
+              22.25800420732469,
+              22.35800420732469
+            ]
+          },
+          "durations_s": [
+            1.9983961906880954,
+            0.1,
+            1.86659317958426,
+            1.0081878555732182,
+            0.1,
+            0.984883038320194,
+            0.9835881839298783,
+            0.1,
+            0.9112171619837603,
+            1.0492436992675465,
+            0.1,
+            0.9087402422212628,
+            1.083273105702155,
+            0.1,
+            0.930615587521998,
+            1.1023207212193031,
+            0.1,
+            0.920875328919708,
+            1.1143340831212776,
+            0.1,
+            0.9360344988733558,
+            1.1097318888040382,
+            0.1,
+            0.9554679891408775,
+            1.1690180077160741,
+            0.1,
+            1.1989328475670453,
+            1.1475074409526769,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "f426c73bfe859e211aeadc5374d9346c2e0258fbb503b6fd236aef591543d575",
+          "outcome": "candidate"
+        },
+        {
+          "stage": "ten_work_0.05_4.0/work",
+          "reps": 10,
+          "mode": "work",
+          "origin": "free",
+          "parent": "ten_seed_torque/torque",
+          "parent_control_sha256": "58d1bd4fd6d3487f6bee7a01e27d24ea041d0ca9ce8b0290261f0a93da5c03eb",
+          "guess_sha256": {
+            "durations": "3f58276fa225dfcc5acf5047bb46c31be13a8ff2056754c1ce1bce9797b410c1",
+            "t": "1c75e861a7c46eeeffd031831479a7af62167a707c68af6a5d3404aebd754023",
+            "x": "9d9b0fc68a43969f944cb8bcab12a23ee3185a91293dbcecf35b14ca6defaf6b",
+            "u": "68550f8e0da8cf32416f7ef4448f9c001fa1972ff615cedc706b57e8b5fd18cc"
+          },
+          "sha256": "d3d9dbd4515d6d638cbc87d16a4ee28f7175701ea12096411795f8a9f53ba15c",
+          "joint_damping_Nms_rad": [
+            0.146,
+            0.84,
+            4.8
+          ],
+          "preparation": false,
+          "nominal_seed": false,
+          "eligible": true,
+          "physical": true,
+          "mesh_ok": true,
+          "planned_ok": true,
+          "reason": "",
+          "replay_steps_s": [
+            0.002,
+            0.001,
+            0.0005
+          ],
+          "status": "Maximum_Iterations_Exceeded",
+          "iterations": 400,
+          "budget": 400,
+          "primal_residual": 0.000962995096083219,
+          "dual_residual": 0.09627241932031749,
+          "mesh": [
+            40,
+            5,
+            45,
+            26,
+            5,
+            22,
+            25,
+            5,
+            23,
+            24,
+            5,
+            23,
+            25,
+            5,
+            23,
+            26,
+            5,
+            23,
+            26,
+            5,
+            24,
+            26,
+            5,
+            24,
+            27,
+            5,
+            24,
+            27,
+            5
+          ],
+          "spacing": 0.05,
+          "seed": 2,
+          "work_J": 2800.508457853688,
+          "torque2": 421592.8521932822,
+          "events": {
+            "first_top": [
+              1.9956229061337394,
+              2.0956229061337392
+            ],
+            "bottom": [
+              3.2693291030335523,
+              3.2693291030335523
+            ],
+            "second_top": [
+              4.329376058607831,
+              4.429376058607831
+            ],
+            "bottom_2": [
+              5.491452233394293,
+              5.491452233394293
+            ],
+            "third_top": [
+              6.363476058916271,
+              6.463476058916271
+            ],
+            "bottom_3": [
+              7.61473714142082,
+              7.61473714142082
+            ],
+            "top_4": [
+              8.4260322846935,
+              8.5260322846935
+            ],
+            "bottom_4": [
+              9.300239175353864,
+              9.300239175353864
+            ],
+            "top_5": [
+              10.511997148763,
+              10.611997148762999
+            ],
+            "bottom_5": [
+              11.404697856410975,
+              11.404697856410975
+            ],
+            "top_6": [
+              12.625974190903936,
+              12.725974190903935
+            ],
+            "bottom_6": [
+              13.51790921138786,
+              13.51790921138786
+            ],
+            "top_7": [
+              14.734698443618136,
+              14.834698443618135
+            ],
+            "bottom_7": [
+              15.620248256464178,
+              15.620248256464178
+            ],
+            "top_8": [
+              16.84188367863645,
+              16.94188367863645
+            ],
+            "bottom_8": [
+              17.72457840090142,
+              17.72457840090142
+            ],
+            "top_9": [
+              18.96644758650742,
+              19.066447586507422
+            ],
+            "bottom_9": [
+              20.245314361593323,
+              20.245314361593323
+            ],
+            "top_10": [
+              21.07418641854256,
+              21.17418641854256
+            ]
+          },
+          "durations_s": [
+            1.999999194885236,
+            0.1,
+            1.218882134214498,
+            1.012798955660706,
+            0.1,
+            1.0651287655863546,
+            0.8690216623417176,
+            0.1,
+            1.149998428646543,
+            0.8123874068861489,
+            0.1,
+            0.8161376153329989,
+            1.1700841696013298,
+            0.1,
+            0.8246231957023002,
+            1.189239267860106,
+            0.1,
+            0.8112357424356921,
+            1.1974307628821546,
+            0.1,
+            0.8011268570076752,
+            1.206066360565305,
+            0.1,
+            0.8096561753421321,
+            1.2153485844467287,
+            0.1,
+            1.1772430177194448,
+            0.8298946795867961,
+            0.1
+          ],
+          "continuation": true,
+          "polish": false,
+          "reversal": false,
+          "interrupted": false,
+          "record_sha256": "85ce9dc185fdd7cb79ed3422c22ef81f118c3ce6667be363a478513da7924c91",
+          "outcome": "candidate"
+        }
+      ]
+    }
+  ],
+  "sha256": "684bd4a794aef3fcd9a31d0a46d0efca59d99df2dd0e24f225a893c6be37f6a4"
+}

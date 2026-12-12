@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pull-Up Lab</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+  <header>
+    <h1>Pull-Up Lab</h1>
+    <a href="./report.pdf">Course report ↗</a>
+  </header>
+  <p class="goal">Keep the shoulder above the bar for <strong>100 ms</strong> within <strong>3 seconds</strong>.</p>
+  <div class="layout">
+    <section class="arena" aria-label="Motion playback">
+      <div class="clock"><output id="clock">0.000 s</output> <label>Top hold <progress id="hold" max="100" value="0"></progress></label></div>
+      <canvas id="body" width="600" height="400" role="img" aria-label="Four-link pull-up model and bar-height line"></canvas>
+      <div class="transport">
+        <button id="play" disabled>Play</button>
+        <label>Timeline <input id="seek" type="range" min="0" max="3000" step="1" value="0" disabled></label>
+      </div>
+    </section>
+    <section class="controls">
+      <h2>Joint commands</h2>
+      <div class="presets" aria-label="Presets">
+        <button data-preset="challenge" aria-pressed="true">Reset challenge</button>
+        <button data-preset="work" aria-pressed="false">Low work</button>
+        <button data-preset="torque" aria-pressed="false">Low squared torque</button>
+      </div>
+      <div id="hip"></div>
+      <details><summary>Elbow and shoulder</summary><div id="arms"></div></details>
+      <button class="primary" id="run" disabled>Run attempt</button>
+      <p id="status" role="status">Loading controls…</p>
+      <p id="score"></p>
+      <p id="best"></p>
+    </section>
+  </div>
+  <section class="telemetry">
+    <h2>Motion traces</h2>
+    <p class="legend"><span>Shoulder height</span> · commanded torque
+      <span class="elbow">Elbow</span> <span class="shoulder">Shoulder</span> <span class="hip">Hip</span>
+    </p>
+    <canvas id="traces" width="1000" height="246" role="img" aria-label="Shoulder height in centimeters and commanded torque in newton-meters over time"></canvas>
+  </section>
+  <section>
+    <h2>Published single-rep controls</h2>
+    <table>
+      <thead><tr><th scope="col">Preset</th><th scope="col">Positive work (J)</th><th scope="col">Squared torque ((N·m)²·s)</th><th scope="col">Finish (s)</th></tr></thead>
+      <tbody id="benchmarks"></tbody>
+    </table>
+    <p class="note">Published scores come from the v2 verification archive. Browser estimates use capped commands and the shoulder hold rule. The course report describes the full verification protocol.</p>
+  </section>
+  <footer>
+    <a href="https://github.com/registerGen/thu/tree/main/26-fall/dyn/pull-up">Source code</a>
+    · Made by codex with registerGen ·
+    <a href="https://registergen.github.io/thu/">Life in THU</a>
+  </footer>
+</main>
+<script type="module" src="./app.mjs"></script>
+</html>

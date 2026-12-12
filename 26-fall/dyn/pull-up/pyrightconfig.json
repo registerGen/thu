@@ -1,0 +1,10 @@
+{
+    "include": ["pullup", "benchmarks", "tests"],
+    "pythonVersion": "3.14",
+    "venvPath": ".",
+    "venv": ".venv",
+    "extraPaths": ["/usr/lib/python3/dist-packages"],
+    "typeCheckingMode": "standard",
+    "reportMissingParameterType": "error",
+    "reportMissingTypeArgument": "error"
+}

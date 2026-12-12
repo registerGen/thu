@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=78.1.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pullup-mechanics"
+version = "1.1.0"
+description = "Joint positive work and torque burden in pull-ups with a four-bar human model"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "casadi==3.8.2",
+    "numpy==2.3.5",
+    "scipy==1.16.3",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.10.7,<4"]
+dev = ["build>=1,<2", "pytest>=9,<10", "ruff==0.17.7", "basedpyright==1.40.2"]
+
+[project.scripts]
+pullup = "pullup.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["pullup", "pullup.*", "references"]
+
+[tool.setuptools.package-data]
+pullup = ["py.typed"]
+references = ["references.json", "references.sha256", "*/*/controls.csv"]

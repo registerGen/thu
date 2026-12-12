@@ -1,0 +1,8 @@
+{
+  "profile": "matched",
+  "coarse_s": 0.05,
+  "fine_s": 0.025,
+  "optimization_iterations": 500,
+  "ten_work_iterations": 400,
+  "smoothing_W": [4.0]
+}
